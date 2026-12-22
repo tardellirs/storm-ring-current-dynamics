@@ -1,0 +1,74 @@
+subtable,row,column,value,estimate,ci95_lower,ci95_upper
+(a) By index and coupling function (B = 1000),SMR; VBs,"α, Cycle 24 / Cycle 23","0.98 [0.93, 1.04]",0.98,0.93,1.04
+(a) By index and coupling function (B = 1000),SMR; VBs,"τ, Cycle 24 / Cycle 23","0.96 [0.89, 1.04]",0.96,0.89,1.04
+(a) By index and coupling function (B = 1000),SMR; VBs,"α, Cycle 25 / Cycle 23","0.92 [0.86, 0.98]",0.92,0.86,0.98
+(a) By index and coupling function (B = 1000),SMR; VBs,"τ, Cycle 25 / Cycle 23","1.08 [0.98, 1.19]",1.08,0.98,1.19
+(a) By index and coupling function (B = 1000),SMR; E_KL,"α, Cycle 24 / Cycle 23","0.98 [0.91, 1.06]",0.98,0.91,1.06
+(a) By index and coupling function (B = 1000),SMR; E_KL,"τ, Cycle 24 / Cycle 23","1.01 [0.92, 1.10]",1.01,0.92,1.10
+(a) By index and coupling function (B = 1000),SMR; E_KL,"α, Cycle 25 / Cycle 23","0.93 [0.86, 1.01]",0.93,0.86,1.01
+(a) By index and coupling function (B = 1000),SMR; E_KL,"τ, Cycle 25 / Cycle 23","1.09 [0.98, 1.22]",1.09,0.98,1.22
+(a) By index and coupling function (B = 1000),SMR; dΦ/dt,"α, Cycle 24 / Cycle 23","0.98 [0.93, 1.04]",0.98,0.93,1.04
+(a) By index and coupling function (B = 1000),SMR; dΦ/dt,"τ, Cycle 24 / Cycle 23","0.98 [0.91, 1.06]",0.98,0.91,1.06
+(a) By index and coupling function (B = 1000),SMR; dΦ/dt,"α, Cycle 25 / Cycle 23","0.92 [0.85, 0.99]",0.92,0.85,0.99
+(a) By index and coupling function (B = 1000),SMR; dΦ/dt,"τ, Cycle 25 / Cycle 23","1.099 [1.002, 1.203]",1.099,1.002,1.203
+(a) By index and coupling function (B = 1000),SMR; Newell-P,"α, Cycle 24 / Cycle 23","1.03 [0.97, 1.10]",1.03,0.97,1.10
+(a) By index and coupling function (B = 1000),SMR; Newell-P,"τ, Cycle 24 / Cycle 23","1.00 [0.92, 1.10]",1.00,0.92,1.10
+(a) By index and coupling function (B = 1000),SMR; Newell-P,"α, Cycle 25 / Cycle 23","0.97 [0.89, 1.06]",0.97,0.89,1.06
+(a) By index and coupling function (B = 1000),SMR; Newell-P,"τ, Cycle 25 / Cycle 23","1.08 [0.98, 1.18]",1.08,0.98,1.18
+(a) By index and coupling function (B = 1000),SYM-H; VBs,"α, Cycle 24 / Cycle 23","0.97 [0.91, 1.03]",0.97,0.91,1.03
+(a) By index and coupling function (B = 1000),SYM-H; VBs,"τ, Cycle 24 / Cycle 23","0.919 [0.843, 0.998]",0.919,0.843,0.998
+(a) By index and coupling function (B = 1000),SYM-H; VBs,"α, Cycle 25 / Cycle 23","0.91 [0.85, 0.98]",0.91,0.85,0.98
+(a) By index and coupling function (B = 1000),SYM-H; VBs,"τ, Cycle 25 / Cycle 23","1.09 [0.98, 1.20]",1.09,0.98,1.20
+(a) By index and coupling function (B = 1000),Dst; VBs,"α, Cycle 24 / Cycle 23","1.00 [0.94, 1.05]",1.00,0.94,1.05
+(a) By index and coupling function (B = 1000),Dst; VBs,"τ, Cycle 24 / Cycle 23","0.926 [0.857, 0.998]",0.926,0.857,0.998
+(a) By index and coupling function (B = 1000),Dst; VBs,"α, Cycle 25 / Cycle 23","0.939 [0.878, 1.003]",0.939,0.878,1.003
+(a) By index and coupling function (B = 1000),Dst; VBs,"τ, Cycle 25 / Cycle 23","1.05 [0.96, 1.15]",1.05,0.96,1.15
+(a) By index and coupling function (B = 1000),SMR; Joint VBs + Newell-P (α_eff),"α, Cycle 24 / Cycle 23","1.01 [0.95, 1.08]",1.01,0.95,1.08
+(a) By index and coupling function (B = 1000),SMR; Joint VBs + Newell-P (α_eff),"α, Cycle 25 / Cycle 23","0.94 [0.87, 1.02]",0.94,0.87,1.02
+(a) By index and coupling function (B = 1000),"SMR; VBs, peak VBs > 5.8 mV/m (134/53 events)","α, Cycle 24 / Cycle 23","1.06 [0.88, 1.26]",1.06,0.88,1.26
+(a) By index and coupling function (B = 1000),"SMR; Joint VBs + Newell-P (α_eff), peak VBs > 5.8 mV/m (134/53 events)","α, Cycle 24 / Cycle 23","1.26 [1.03, 1.57]",1.26,1.03,1.57
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",All events (B = 500),"Events, Cycle 23 / Cycle 24",2735/1947,,,
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",All events (B = 500),α ratio,"0.98 [0.93, 1.03]",0.98,0.93,1.03
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",All events (B = 500),τ ratio,"0.96 [0.89, 1.04]",0.96,0.89,1.04
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",All events (B = 500),Gain ratio,"0.945 [0.891, 0.998]",0.945,0.891,0.998
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common 24-h post-forcing interval,"Events, Cycle 23 / Cycle 24",450/457,,,
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common 24-h post-forcing interval,α ratio,"1.02 [0.92, 1.12]",1.02,0.92,1.12
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common 24-h post-forcing interval,τ ratio,"0.82 [0.70, 0.94]",0.82,0.70,0.94
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common 24-h post-forcing interval,Gain ratio,"0.84 [0.73, 0.96]",0.84,0.73,0.96
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common 48-h post-forcing interval,"Events, Cycle 23 / Cycle 24",253/299,,,
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common 48-h post-forcing interval,α ratio,"1.04 [0.94, 1.16]",1.04,0.94,1.16
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common 48-h post-forcing interval,τ ratio,"0.86 [0.75, 0.98]",0.86,0.75,0.98
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common 48-h post-forcing interval,Gain ratio,"0.90 [0.80, 1.02]",0.90,0.80,1.02
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Matched forcing (1:1),"Events, Cycle 23 / Cycle 24",1783/1783,,,
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Matched forcing (1:1),α ratio,"1.03 [0.96, 1.09]",1.03,0.96,1.09
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Matched forcing (1:1),τ ratio,"0.915 [0.833, 1.001]",0.915,0.833,1.001
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Matched forcing (1:1),Gain ratio,"0.939 [0.886, 1.001]",0.939,0.886,1.001
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",≥ 95% valid VBs,"Events, Cycle 23 / Cycle 24",2504/1621,,,
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",≥ 95% valid VBs,α ratio,"0.97 [0.92, 1.04]",0.97,0.92,1.04
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",≥ 95% valid VBs,τ ratio,"0.96 [0.88, 1.04]",0.96,0.88,1.04
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",≥ 95% valid VBs,Gain ratio,"0.93 [0.88, 0.99]",0.93,0.88,0.99
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 66–87 sfu,"Events, Cycle 23 / Cycle 24",687/874,,,
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 66–87 sfu,α ratio,"0.95 [0.87, 1.04]",0.95,0.87,1.04
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 66–87 sfu,τ ratio,"0.98 [0.88, 1.10]",0.98,0.88,1.10
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 66–87 sfu,Gain ratio,"0.93 [0.86, 1.02]",0.93,0.86,1.02
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 87–127 sfu,"Events, Cycle 23 / Cycle 24",868/692,,,
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 87–127 sfu,α ratio,"0.91 [0.82, 0.99]",0.91,0.82,0.99
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 87–127 sfu,τ ratio,"1.10 [0.95, 1.25]",1.10,0.95,1.25
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 87–127 sfu,Gain ratio,"0.99 [0.88, 1.12]",0.99,0.88,1.12
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 127–231 sfu,"Events, Cycle 23 / Cycle 24",1180/381,,,
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 127–231 sfu,α ratio,"1.01 [0.93, 1.12]",1.01,0.93,1.12
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 127–231 sfu,τ ratio,"0.98 [0.85, 1.13]",0.98,0.85,1.13
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)",Common F10.7 tercile 127–231 sfu,Gain ratio,"1.00 [0.91, 1.09]",1.00,0.91,1.09
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)","Common F10.7 tercile (lowest), common 24-h interval",τ ratio,"0.92 [0.79, 1.08]",0.92,0.79,1.08
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)","Common F10.7 tercile (middle), common 24-h interval",τ ratio,"0.87 [0.64, 1.18]",0.87,0.64,1.18
+"(b) Cycle 24 relative to Cycle 23 under alternative windows, matching, completeness and common F10.7 terciles (SMR, VBs)","Common F10.7 tercile (highest), common 24-h interval",τ ratio,"0.84 [0.69, 1.06]",0.84,0.69,1.06
+"(c) Ratio of recovery times, Cycle 24 to Cycle 23, on identical events in three indices (6,167 events)",VBs,SMR,"0.96 [0.89, 1.04]",0.96,0.89,1.04
+"(c) Ratio of recovery times, Cycle 24 to Cycle 23, on identical events in three indices (6,167 events)",VBs,SYM-H,"0.923 [0.849, 1.004]",0.923,0.849,1.004
+"(c) Ratio of recovery times, Cycle 24 to Cycle 23, on identical events in three indices (6,167 events)",VBs,Dst,"0.925 [0.860, 1.000]",0.925,0.860,1.000
+"(c) Ratio of recovery times, Cycle 24 to Cycle 23, on identical events in three indices (6,167 events)",VBs,SYM-H − SMR,"−0.038 [−0.073, −0.001]",-0.038,-0.073,-0.001
+"(c) Ratio of recovery times, Cycle 24 to Cycle 23, on identical events in three indices (6,167 events)",VBs,Dst − SMR,"−0.036 [−0.072, −0.003]",-0.036,-0.072,-0.003
+"(c) Ratio of recovery times, Cycle 24 to Cycle 23, on identical events in three indices (6,167 events)",dΦ/dt,SMR,"0.98 [0.91, 1.06]",0.98,0.91,1.06
+"(c) Ratio of recovery times, Cycle 24 to Cycle 23, on identical events in three indices (6,167 events)",dΦ/dt,SYM-H,"0.94 [0.87, 1.02]",0.94,0.87,1.02
+"(c) Ratio of recovery times, Cycle 24 to Cycle 23, on identical events in three indices (6,167 events)",dΦ/dt,Dst,"0.94 [0.87, 1.01]",0.94,0.87,1.01
+"(c) Ratio of recovery times, Cycle 24 to Cycle 23, on identical events in three indices (6,167 events)",dΦ/dt,SYM-H − SMR,"−0.039 [−0.073, −0.004]",-0.039,-0.073,-0.004
+"(c) Ratio of recovery times, Cycle 24 to Cycle 23, on identical events in three indices (6,167 events)",dΦ/dt,Dst − SMR,"−0.043 [−0.077, −0.012]",-0.043,-0.077,-0.012

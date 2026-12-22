@@ -1,0 +1,69 @@
+subtable,row,column,value,estimate,ci95_lower,ci95_upper
+(a) Field relative to quiet days and to its pre-event value,"Night side (18–06 MLT), 10–48 h after forcing, weighted","Events, low / high",716 / 555,,,
+(a) Field relative to quiet days and to its pre-event value,"Night side (18–06 MLT), 10–48 h after forcing, weighted",High minus low (nT),"+1.6 [+0.3, +2.8]",+1.6,+0.3,+2.8
+(a) Field relative to quiet days and to its pre-event value,Dusk (15–21 MLT),"Events, low / high",632 / 457,,,
+(a) Field relative to quiet days and to its pre-event value,Dusk (15–21 MLT),High minus low (nT),"+2.8 [+1.6, +4.1]",+2.8,+1.6,+4.1
+(a) Field relative to quiet days and to its pre-event value,Midnight (21–03 MLT),"Events, low / high",597 / 389,,,
+(a) Field relative to quiet days and to its pre-event value,Midnight (21–03 MLT),High minus low (nT),"+1.5 [+0.1, +2.9]",+1.5,+0.1,+2.9
+(a) Field relative to quiet days and to its pre-event value,Dawn (03–09 MLT),"Events, low / high",608 / 456,,,
+(a) Field relative to quiet days and to its pre-event value,Dawn (03–09 MLT),High minus low (nT),"+1.3 [+0.0, +2.6]",+1.3,+0.0,+2.6
+(a) Field relative to quiet days and to its pre-event value,Noon (09–15 MLT),"Events, low / high",586 / 406,,,
+(a) Field relative to quiet days and to its pre-event value,Noon (09–15 MLT),High minus low (nT),"+1.9 [+0.6, +3.3]",+1.9,+0.6,+3.3
+(a) Field relative to quiet days and to its pre-event value,Dusk minus dawn in the same event,"Events, low / high",542 / 367,,,
+(a) Field relative to quiet days and to its pre-event value,Dusk minus dawn in the same event,High minus low (nT),"+1.2 [+0.6, +1.7]",+1.2,+0.6,+1.7
+(a) Field relative to quiet days and to its pre-event value,Midnight minus noon in the same event,"Events, low / high",514 / 300,,,
+(a) Field relative to quiet days and to its pre-event value,Midnight minus noon in the same event,High minus low (nT),"+0.0 [−1.5, +1.5]",+0.0,-1.5,+1.5
+(a) Field relative to quiet days and to its pre-event value,"Night side, 10–24 h","Events, low / high",785 / 647,,,
+(a) Field relative to quiet days and to its pre-event value,"Night side, 10–24 h",High minus low (nT),"+1.7 [+0.5, +2.8]",+1.7,+0.5,+2.8
+(a) Field relative to quiet days and to its pre-event value,"Night side, 24–48 h","Events, low / high",585 / 405,,,
+(a) Field relative to quiet days and to its pre-event value,"Night side, 24–48 h",High minus low (nT),"+1.9 [+0.6, +3.4]",+1.9,+0.6,+3.4
+(a) Field relative to quiet days and to its pre-event value,"Night side, late increment (24–48 h minus 10–24 h)","Events, low / high",567 / 383,,,
+(a) Field relative to quiet days and to its pre-event value,"Night side, late increment (24–48 h minus 10–24 h)",High minus low (nT),"−0.5 [−1.3, +0.3]",-0.5,-1.3,+0.3
+(a) Field relative to quiet days and to its pre-event value,"Noon, late increment (24–48 h minus 10–24 h)","Events, low / high",383 / 219,,,
+(a) Field relative to quiet days and to its pre-event value,"Noon, late increment (24–48 h minus 10–24 h)",High minus low (nT),"+0.5 [−0.9, +2.2]",+0.5,-0.9,+2.2
+(a) Field relative to quiet days and to its pre-event value,"Peak (within 2 h of the end of forcing, all local times)","Events, low / high","1,812 / 1,982",,,
+(a) Field relative to quiet days and to its pre-event value,"Peak (within 2 h of the end of forcing, all local times)",High minus low (nT),"+1.7 [+0.7, +2.6]",+1.7,+0.7,+2.6
+(a) Field relative to quiet days and to its pre-event value,Pre-event level relative to quiet days,"Events, low / high","1,814 / 1,982",,,
+(a) Field relative to quiet days and to its pre-event value,Pre-event level relative to quiet days,High minus low (nT),"+0.6 [−0.2, +1.3]",+0.6,-0.2,+1.3
+(a) Field relative to quiet days and to its pre-event value,"Night side, late level relative to quiet days (pre-event level not subtracted)","Events, low / high",718 / 557,,,
+(a) Field relative to quiet days and to its pre-event value,"Night side, late level relative to quiet days (pre-event level not subtracted)",High minus low (nT),"+3.0 [+2.2, +3.7]",+3.0,+2.2,+3.7
+(b) Variants of the night-side contrast at 10–48 h,Baseline from the previous day,"Events, low / high",722 / 557,,,
+(b) Variants of the night-side contrast at 10–48 h,Baseline from the previous day,High minus low (nT),"+1.6 [+0.4, +2.8]",+1.6,+0.4,+2.8
+(b) Variants of the night-side contrast at 10–48 h,Unweighted means,"Events, low / high",716 / 555,,,
+(b) Variants of the night-side contrast at 10–48 h,Unweighted means,High minus low (nT),"+1.0 [−0.2, +2.1]",+1.0,-0.2,+2.1
+(b) Variants of the night-side contrast at 10–48 h,Medians,"Events, low / high",716 / 555,,,
+(b) Variants of the night-side contrast at 10–48 h,Medians,High minus low (nT),"+1.1 [−0.1, +2.3]",+1.1,-0.1,+2.3
+(b) Variants of the night-side contrast at 10–48 h,Regression on forcing and pressure,"Events, low / high",713 / 548,,,
+(b) Variants of the night-side contrast at 10–48 h,Regression on forcing and pressure,High minus low (nT),"+1.1 [−0.1, +2.2]",+1.1,-0.1,+2.2
+(b) Variants of the night-side contrast at 10–48 h,"Weighting on forcing, pre-event field and pre-event SMR","Events, low / high",716 / 555,,,
+(b) Variants of the night-side contrast at 10–48 h,"Weighting on forcing, pre-event field and pre-event SMR",High minus low (nT),"+2.3 [+1.5, +3.1]",+2.3,+1.5,+3.1
+(b) Variants of the night-side contrast at 10–48 h,Matched in pre-event field,"Events, low / high",552 pairs,,,
+(b) Variants of the night-side contrast at 10–48 h,Matched in pre-event field,High minus low (nT),"+2.5 [+1.8, +3.2]",+2.5,+1.8,+3.2
+(b) Variants of the night-side contrast at 10–48 h,"Matched in pre-event field, pre-event SMR and forcing","Events, low / high",336 pairs,,,
+(b) Variants of the night-side contrast at 10–48 h,"Matched in pre-event field, pre-event SMR and forcing",High minus low (nT),"+2.5 [+1.6, +3.3]",+2.5,+1.6,+3.3
+(b) Variants of the night-side contrast at 10–48 h,"Matched in pre-event SMR, forcing and pressure","Events, low / high",117 pairs,,,
+(b) Variants of the night-side contrast at 10–48 h,"Matched in pre-event SMR, forcing and pressure",High minus low (nT),"+1.1 [−1.2, +3.5]",+1.1,-1.2,+3.5
+(b) Variants of the night-side contrast at 10–48 h,Events without further forcing for 48 h,"Events, low / high",440 / 234,,,
+(b) Variants of the night-side contrast at 10–48 h,Events without further forcing for 48 h,High minus low (nT),"+2.3 [+0.8, +4.1]",+2.3,+0.8,+4.1
+(b) Variants of the night-side contrast at 10–48 h,Window not cut at the next event,"Events, low / high","1,810 / 1,979",,,
+(b) Variants of the night-side contrast at 10–48 h,Window not cut at the next event,High minus low (nT),"+0.2 [−0.6, +1.1]",+0.2,-0.6,+1.1
+(b) Variants of the night-side contrast at 10–48 h,At least 3 h of night-side samples,"Events, low / high",804 / 664,,,
+(b) Variants of the night-side contrast at 10–48 h,At least 3 h of night-side samples,High minus low (nT),"+1.5 [+0.4, +2.7]",+1.5,+0.4,+2.7
+(b) Variants of the night-side contrast at 10–48 h,GOES 8–15,"Events, low / high",624 / 357,,,
+(b) Variants of the night-side contrast at 10–48 h,GOES 8–15,High minus low (nT),"+1.0 [−0.3, +2.4]",+1.0,-0.3,+2.4
+(b) Variants of the night-side contrast at 10–48 h,GOES 16–18,"Events, low / high",197 / 198,,,
+(b) Variants of the night-side contrast at 10–48 h,GOES 16–18,High minus low (nT),"+3.2 [+0.7, +5.3]",+3.2,+0.7,+5.3
+(b) Variants of the night-side contrast at 10–48 h,Cycle 23,"Events, low / high",301 / 268,,,
+(b) Variants of the night-side contrast at 10–48 h,Cycle 23,High minus low (nT),"+1.0 [−0.7, +3.0]",+1.0,-0.7,+3.0
+(b) Variants of the night-side contrast at 10–48 h,Cycle 24,"Events, low / high",317 / 89,,,
+(b) Variants of the night-side contrast at 10–48 h,Cycle 24,High minus low (nT),"+0.6 [−1.6, +3.0]",+0.6,-1.6,+3.0
+(b) Variants of the night-side contrast at 10–48 h,Cycle 25,"Events, low / high",98 / 198,,,
+(b) Variants of the night-side contrast at 10–48 h,Cycle 25,High minus low (nT),"+2.3 [−1.0, +5.2]",+2.3,-1.0,+5.2
+(c) SMR on the same events,"SMR in the same samples, night side, 10–48 h","Events, low / high",806 / 665,,,
+(c) SMR on the same events,"SMR in the same samples, night side, 10–48 h",High minus low (nT),"+5.3 [+3.9, +6.4]",+5.3,+3.9,+6.4
+(c) SMR on the same events,"SMR, late increment (24–48 h minus 10–24 h)","Events, low / high",567 / 383,,,
+(c) SMR on the same events,"SMR, late increment (24–48 h minus 10–24 h)",High minus low (nT),"+2.1 [+1.3, +2.9]",+2.1,+1.3,+2.9
+(c) SMR on the same events,SMR at the peak,"Events, low / high","1,818 / 1,984",,,
+(c) SMR on the same events,SMR at the peak,High minus low (nT),"+3.3 [+2.6, +4.0]",+3.3,+2.6,+4.0
+(c) SMR on the same events,Field at geosynchronous orbit minus the value predicted from SMR,"Events, low / high",716 / 555,,,
+(c) SMR on the same events,Field at geosynchronous orbit minus the value predicted from SMR,High minus low (nT),"−1.0 [−1.9, +0.1]",-1.0,-1.9,+0.1

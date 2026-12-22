@@ -1,0 +1,72 @@
+{
+ "truth": {
+  "VBs": {
+   "alpha": [
+    -3.308034822309391
+   ],
+   "tau": 7.077574233864172,
+   "b": 8.519006751964561
+  },
+  "dPhiP": {
+   "alpha": [
+    -0.32861687322506244
+   ],
+   "tau": 7.713957097842106,
+   "b": 13.113846867356282
+  },
+  "mix": {
+   "alpha": [
+    -2.093580148821263,
+    -0.15392757953450661
+   ],
+   "tau": 7.079073134974522,
+   "b": 11.087593019124432
+  }
+ },
+ "sir": {
+  "sir_hss_med": {
+   "mix_dphip": 0.8255,
+   "mix_joint": 0.9968,
+   "mix_vbs": 1.0956
+  },
+  "sir_hss_cover": {
+   "mix_dphip": 0.034,
+   "mix_joint": 0.942,
+   "mix_vbs": 0.458
+  }
+ },
+ "sheath": {
+  "sheath_med": {
+   "mix_dphip": 0.816,
+   "mix_joint": 1.0027,
+   "mix_vbs": 1.1618
+  },
+  "sheath_cover": {
+   "mix_dphip": 0.152,
+   "mix_joint": 0.93,
+   "mix_vbs": 0.324
+  }
+ },
+ "sir_verdict": {
+  "equal (H1)": {
+   "mix_dphip": 0.0,
+   "mix_joint": 0.658,
+   "mix_vbs": 0.004
+  },
+  "higher (H3)": {
+   "mix_dphip": 0.0,
+   "mix_joint": 0.018,
+   "mix_vbs": 0.542
+  },
+  "inconclusive": {
+   "mix_dphip": 0.034,
+   "mix_joint": 0.284,
+   "mix_vbs": 0.454
+  },
+  "lower (H2)": {
+   "mix_dphip": 0.966,
+   "mix_joint": 0.04,
+   "mix_vbs": 0.0
+  }
+ }
+}

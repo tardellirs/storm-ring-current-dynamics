@@ -1,0 +1,198 @@
+subtable,row,column,value,estimate,ci95_lower,ci95_upper
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, daily","ΔSSE, SMR","−0.53% [−0.91, −0.16]",-0.53,-0.91,-0.16
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, daily","ΔSSE, SYM-H","−0.41% [−0.74, −0.09]",-0.41,-0.74,-0.09
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, daily",Correlation with 81-day centered F10.7,0.94,0.94,,
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 27-d mean","ΔSSE, SMR","−0.41% [−0.77, −0.06]",-0.41,-0.77,-0.06
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 27-d mean","ΔSSE, SYM-H","−0.29% [−0.55, −0.02]",-0.29,-0.55,-0.02
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 27-d mean",Correlation with 81-day centered F10.7,0.98,0.98,,
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 81-d centered mean","ΔSSE, SMR","−0.41% [−0.77, −0.05]",-0.41,-0.77,-0.05
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 81-d centered mean","ΔSSE, SYM-H","−0.34% [−0.62, −0.04]",-0.34,-0.62,-0.04
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 81-d centered mean",Correlation with 81-day centered F10.7,1.00,1.00,,
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 81-d trailing mean","ΔSSE, SMR","−0.38% [−0.74, −0.03]",-0.38,-0.74,-0.03
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 81-d trailing mean","ΔSSE, SYM-H","−0.34% [−0.62, −0.05]",-0.34,-0.62,-0.05
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 81-d trailing mean",Correlation with 81-day centered F10.7,0.98,0.98,,
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 365-d mean","ΔSSE, SMR","−0.40% [−0.78, −0.04]",-0.40,-0.78,-0.04
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 365-d mean","ΔSSE, SYM-H","−0.38% [−0.69, −0.06]",-0.38,-0.69,-0.06
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"F10.7, 365-d mean",Correlation with 81-day centered F10.7,0.92,0.92,,
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"Sunspot number, 81-d mean","ΔSSE, SMR","−0.49% [−0.90, −0.13]",-0.49,-0.90,-0.13
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"Sunspot number, 81-d mean","ΔSSE, SYM-H","−0.41% [−0.70, −0.11]",-0.41,-0.70,-0.11
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"Sunspot number, 81-d mean",Correlation with 81-day centered F10.7,0.97,0.97,,
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"ap, 81-d mean","ΔSSE, SMR","−0.02% [−0.22, +0.18]",-0.02,-0.22,+0.18
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"ap, 81-d mean","ΔSSE, SYM-H","−0.03% [−0.21, +0.16]",-0.03,-0.21,+0.16
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"ap, 81-d mean",Correlation with 81-day centered F10.7,0.53,0.53,,
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"V, 81-d mean","ΔSSE, SMR","−0.06% [−0.26, +0.13]",-0.06,-0.26,+0.13
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"V, 81-d mean","ΔSSE, SYM-H","+0.04% [−0.11, +0.19]",+0.04,-0.11,+0.19
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"V, 81-d mean",Correlation with 81-day centered F10.7,0.17,0.17,,
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"N, 81-d mean","ΔSSE, SMR","+0.09% [−0.10, +0.30]",+0.09,-0.10,+0.30
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"N, 81-d mean","ΔSSE, SYM-H","+0.07% [−0.09, +0.23]",+0.07,-0.09,+0.23
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"N, 81-d mean",Correlation with 81-day centered F10.7,−0.04,-0.04,,
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"IMF magnitude B, 81-d mean","ΔSSE, SMR","−0.14% [−0.40, +0.11]",-0.14,-0.40,+0.11
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"IMF magnitude B, 81-d mean","ΔSSE, SYM-H","−0.11% [−0.33, +0.10]",-0.11,-0.33,+0.10
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"IMF magnitude B, 81-d mean",Correlation with 81-day centered F10.7,0.77,0.77,,
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"VBs, 81-d mean","ΔSSE, SMR","−0.07% [−0.28, +0.15]",-0.07,-0.28,+0.15
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"VBs, 81-d mean","ΔSSE, SYM-H","+0.03% [−0.13, +0.20]",+0.03,-0.13,+0.20
+(a) Out-of-event error with parameters by tercile of activity and climate measures (81-day means unless stated),"VBs, 81-d mean",Correlation with 81-day centered F10.7,0.62,0.62,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","ap, tercile 1",τ ratio,"0.81 [0.69, 0.93]",0.81,0.69,0.93
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","ap, tercile 1",Events low/high,"1,352/262",,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","ap, tercile 2",τ ratio,"0.75 [0.66, 0.86]",0.75,0.66,0.86
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","ap, tercile 2",Events low/high,575/756,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","ap, tercile 3",τ ratio,"0.78 [0.65, 0.93]",0.78,0.65,0.93
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","ap, tercile 3",Events low/high,"129/1,029",,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","V, tercile 1",τ ratio,"0.78 [0.68, 0.89]",0.78,0.68,0.89
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","V, tercile 1",Events low/high,960/585,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","V, tercile 2",τ ratio,"0.76 [0.65, 0.89]",0.76,0.65,0.89
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","V, tercile 2",Events low/high,585/705,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","V, tercile 3",τ ratio,"0.75 [0.66, 0.86]",0.75,0.66,0.86
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","V, tercile 3",Events low/high,511/757,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","N, tercile 1",τ ratio,"0.70 [0.61, 0.79]",0.70,0.61,0.79
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","N, tercile 1",Events low/high,501/627,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","N, tercile 2",τ ratio,"0.86 [0.75, 0.98]",0.86,0.75,0.98
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","N, tercile 2",Events low/high,718/796,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","N, tercile 3",τ ratio,"0.73 [0.64, 0.84]",0.73,0.64,0.84
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","N, tercile 3",Events low/high,837/624,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","IMF magnitude B, tercile 1",τ ratio,"0.77 [0.66, 0.88]",0.77,0.66,0.88
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","IMF magnitude B, tercile 1",Events low/high,"1,714/79",,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","IMF magnitude B, tercile 2",τ ratio,"0.78 [0.65, 0.93]",0.78,0.65,0.93
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","IMF magnitude B, tercile 2",Events low/high,321/629,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","IMF magnitude B, tercile 3",τ ratio,"1.08 [0.56, 1.73]",1.08,0.56,1.73
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","IMF magnitude B, tercile 3",Events low/high,"21/1,339",,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","VBs, tercile 1",τ ratio,"0.74 [0.64, 0.84]",0.74,0.64,0.84
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","VBs, tercile 1",Events low/high,"1,485/237",,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","VBs, tercile 2",τ ratio,"0.77 [0.68, 0.89]",0.77,0.68,0.89
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","VBs, tercile 2",Events low/high,564/677,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","post-forcing VBs, tercile 1",τ ratio,"0.77 [0.69, 0.87]",0.77,0.69,0.87
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","post-forcing VBs, tercile 1",Events low/high,637/696,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","post-forcing VBs, tercile 2",τ ratio,"0.79 [0.69, 0.89]",0.79,0.69,0.89
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","post-forcing VBs, tercile 2",Events low/high,758/649,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","post-forcing VBs, tercile 3",τ ratio,"0.84 [0.68, 1.03]",0.84,0.68,1.03
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","post-forcing VBs, tercile 3",Events low/high,642/674,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","SME per unit VBs during forcing, tercile 1",τ ratio,"0.74 [0.64, 0.86]",0.74,0.64,0.86
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","SME per unit VBs during forcing, tercile 1",Events low/high,628/900,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","SME per unit VBs during forcing, tercile 2",τ ratio,"0.79 [0.69, 0.91]",0.79,0.69,0.91
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","SME per unit VBs during forcing, tercile 2",Events low/high,694/642,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","SME per unit VBs during forcing, tercile 3",τ ratio,"0.71 [0.62, 0.80]",0.71,0.62,0.80
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","SME per unit VBs during forcing, tercile 3",Events low/high,734/505,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","PCN per unit E_KL during forcing, tercile 1",τ ratio,"0.75 [0.64, 0.87]",0.75,0.64,0.87
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","PCN per unit E_KL during forcing, tercile 1",Events low/high,496/766,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","PCN per unit E_KL during forcing, tercile 2",τ ratio,"0.83 [0.73, 0.95]",0.83,0.73,0.95
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","PCN per unit E_KL during forcing, tercile 2",Events low/high,688/551,,,
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","PCN per unit E_KL during forcing, tercile 3",τ ratio,"0.71 [0.61, 0.85]",0.71,0.61,0.85
+"(b) τ ratio inside terciles of climate, driving and convection measures (SMR)","PCN per unit E_KL during forcing, tercile 3",Events low/high,872/414,,,
+(c) Local time sectors and seasons (SMR),SMR 00 MLT sector (common events),τ ratio,"0.84 [0.78, 0.91]",0.84,0.78,0.91
+(c) Local time sectors and seasons (SMR),SMR 00 MLT sector (common events),α ratio,"0.97 [0.90, 1.02]",0.97,0.90,1.02
+(c) Local time sectors and seasons (SMR),SMR 00 MLT sector (common events),Events,"6,167",6167,,
+(c) Local time sectors and seasons (SMR),SMR 06 MLT sector (common events),τ ratio,"0.87 [0.79, 0.96]",0.87,0.79,0.96
+(c) Local time sectors and seasons (SMR),SMR 06 MLT sector (common events),α ratio,"0.91 [0.83, 0.98]",0.91,0.83,0.98
+(c) Local time sectors and seasons (SMR),SMR 06 MLT sector (common events),Events,"6,167",6167,,
+(c) Local time sectors and seasons (SMR),SMR 12 MLT sector (common events),τ ratio,"0.65 [0.58, 0.72]",0.65,0.58,0.72
+(c) Local time sectors and seasons (SMR),SMR 12 MLT sector (common events),α ratio,"1.32 [1.23, 1.41]",1.32,1.23,1.41
+(c) Local time sectors and seasons (SMR),SMR 12 MLT sector (common events),Events,"6,167",6167,,
+(c) Local time sectors and seasons (SMR),SMR 18 MLT sector (common events),τ ratio,"0.71 [0.65, 0.77]",0.71,0.65,0.77
+(c) Local time sectors and seasons (SMR),SMR 18 MLT sector (common events),α ratio,"1.33 [1.25, 1.42]",1.33,1.25,1.42
+(c) Local time sectors and seasons (SMR),SMR 18 MLT sector (common events),Events,"6,167",6167,,
+(c) Local time sectors and seasons (SMR),"Dayside (12, 18 MLT) relative to night-side (00, 06 MLT) τ ratio (joint bootstrap)",τ ratio,"0.79 [0.74, 0.86]",0.79,0.74,0.86
+(c) Local time sectors and seasons (SMR),"Equinox months (Mar, Apr, Sep, Oct)",τ ratio,"0.73 [0.63, 0.85]",0.73,0.63,0.85
+(c) Local time sectors and seasons (SMR),"Equinox months (Mar, Apr, Sep, Oct)",α ratio,"1.18 [1.06, 1.29]",1.18,1.06,1.29
+(c) Local time sectors and seasons (SMR),"Equinox months (Mar, Apr, Sep, Oct)",Events,"2,119",2119,,
+(c) Local time sectors and seasons (SMR),June solstice (May–Aug),τ ratio,"0.77 [0.68, 0.88]",0.77,0.68,0.88
+(c) Local time sectors and seasons (SMR),June solstice (May–Aug),α ratio,"1.10 [0.99, 1.24]",1.10,0.99,1.24
+(c) Local time sectors and seasons (SMR),June solstice (May–Aug),Events,"1,977",1977,,
+(c) Local time sectors and seasons (SMR),December solstice (Nov–Feb),τ ratio,"0.81 [0.72, 0.91]",0.81,0.72,0.91
+(c) Local time sectors and seasons (SMR),December solstice (Nov–Feb),α ratio,"1.06 [0.97, 1.15]",1.06,0.97,1.15
+(c) Local time sectors and seasons (SMR),December solstice (Nov–Feb),Events,"2,071",2071,,
+(c) Local time sectors and seasons (SMR),Equinox relative to solstice τ ratio (joint bootstrap),τ ratio,"0.92 [0.78, 1.10]",0.92,0.78,1.10
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Index per unit VBs during forcing, low/high, Cycle 24: SML / AL",First value,"1.24 [1.15, 1.32]",1.24,1.15,1.32
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Index per unit VBs during forcing, low/high, Cycle 24: SML / AL",Second value,"1.24 [1.16, 1.36]",1.24,1.16,1.36
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Index per unit VBs during forcing, low/high, Cycle 24: SML / AL",Note,"stations 0.94; SME 1.26; AU 1.26 [1.19, 1.36]",,,
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Index per unit VBs during forcing, low/high, Cycle 25: SML / AL",First value,"1.12 [1.06, 1.18]",1.12,1.06,1.18
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Index per unit VBs during forcing, low/high, Cycle 25: SML / AL",Second value,"1.05 [0.99, 1.11]",1.05,0.99,1.11
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Index per unit VBs during forcing, low/high, Cycle 25: SML / AL",Note,"stations 0.92; SME 1.07; AU 0.91 [0.86, 0.97]",,,
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Log-log regression on VBs, low-activity factor: SML",First value,"1.18 [1.16, 1.21]",1.18,1.16,1.21
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Log-log regression on VBs, low-activity factor: SML",Note,"slope 0.81; 4,103 events",,,
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Log-log regression on VBs, low-activity factor: AU",First value,"0.91 [0.89, 0.94]",0.91,0.89,0.94
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Log-log regression on VBs, low-activity factor: AU",Note,"slope 0.80; 4,103 events",,,
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","SML, low-activity factor at equal VBs: + speed / + speed, driver, season, cycle",First value,"1.15 [1.13, 1.18]",1.15,1.13,1.18
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","SML, low-activity factor at equal VBs: + speed / + speed, driver, season, cycle",Second value,"1.11 [1.09, 1.13]",1.11,1.09,1.13
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","SML, low-activity factor at equal VBs: + speed / + speed, driver, season, cycle",Note,"4,103 events",,,
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","AU, low-activity factor at equal VBs: + speed / + speed, driver, season, cycle",First value,"0.90 [0.88, 0.93]",0.90,0.88,0.93
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","AU, low-activity factor at equal VBs: + speed / + speed, driver, season, cycle",Second value,"0.87 [0.84, 0.89]",0.87,0.84,0.89
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","AU, low-activity factor at equal VBs: + speed / + speed, driver, season, cycle",Note,"4,103 events",,,
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","AU, low-activity factor by season (+ speed): May–Aug / Nov–Feb",First value,"0.77 [0.75, 0.80]",0.77,0.75,0.80
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","AU, low-activity factor by season (+ speed): May–Aug / Nov–Feb",Second value,"0.93 [0.89, 0.98]",0.93,0.89,0.98
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","AU, low-activity factor by season (+ speed): May–Aug / Nov–Feb",Note,equinox 0.84,,,
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","AU, low-activity factor by cycle (+ speed, driver, season): Cycle 23 / Cycle 24",First value,"0.82 [0.79, 0.85]",0.82,0.79,0.85
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","AU, low-activity factor by cycle (+ speed, driver, season): Cycle 23 / Cycle 24",Second value,"0.98 [0.92, 1.05]",0.98,0.92,1.05
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","AU, low-activity factor by cycle (+ speed, driver, season): Cycle 23 / Cycle 24",Note,Cycle 25 0.87,,,
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","PCN during forcing, per unit E_KL, low-activity relative difference: driving only / all covariates",First value,"+11.9% [+9.9, +14.0]",+11.9,+9.9,+14.0
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","PCN during forcing, per unit E_KL, low-activity relative difference: driving only / all covariates",Second value,"+8.6% [+6.5, +10.6]",+8.6,+6.5,+10.6
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","PCN during forcing, per unit E_KL, low-activity relative difference: driving only / all covariates",Note,"Cycle 23 +6.7%, Cycle 24 +6.0%",,,
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Low-activity factor at equal VBs, all covariates plus log Alfvén Mach number: SML / AL",First value,"1.06 [1.04, 1.08]",1.06,1.04,1.08
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Low-activity factor at equal VBs, all covariates plus log Alfvén Mach number: SML / AL",Second value,"1.01 [0.98, 1.04]",1.01,0.98,1.04
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","Low-activity factor at equal VBs, all covariates plus log Alfvén Mach number: SML / AL",Note,"AU 0.85 [0.83, 0.88]",,,
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","PCN during forcing per unit E_KL, all covariates plus log Alfvén Mach number",First value,"+4.5% [+2.4, +6.7]",+4.5,+2.4,+6.7
+"(d) Electrojets and polar cap at equal driving, low relative to high activity","PCN during forcing per unit E_KL, all covariates plus log Alfvén Mach number",Note,to 2024,,,
+(e) The 12 h after forcing: residual driving and asymmetry,"Median VBs, low/high",Value,"1.00 [0.95, 1.04]",1.00,0.95,1.04
+(e) The 12 h after forcing: residual driving and asymmetry,"Median VBs, low/high",Note,medians 0.43 / 0.43,,,
+(e) The 12 h after forcing: residual driving and asymmetry,"Median E_KL, low/high",Value,"0.84 [0.82, 0.88]",0.84,0.82,0.88
+(e) The 12 h after forcing: residual driving and asymmetry,"Median E_KL, low/high",Note,medians 0.84 / 0.99,,,
+(e) The 12 h after forcing: residual driving and asymmetry,"Median SMR18 − SMR06, low − high (nT)",Value,"−1.1 [−1.5, −0.8]",-1.1,-1.5,-0.8
+(e) The 12 h after forcing: residual driving and asymmetry,"Median ASY-H, low − high (nT)",Value,"−3.2 [−3.6, −2.6]",-3.2,-3.6,-2.6
+(f) Direct term c·Q(t) in the observation equation (common events),SMR,τ ratio without,"0.77 [0.71, 0.83]",0.77,0.71,0.83
+(f) Direct term c·Q(t) in the observation equation (common events),SMR,τ ratio with,"0.76 [0.70, 0.83]",0.76,0.70,0.83
+(f) Direct term c·Q(t) in the observation equation (common events),SMR,"c, low / high (nT (mV/m)⁻¹)",0.26 / 0.18,,,
+(f) Direct term c·Q(t) in the observation equation (common events),SMR00,τ ratio without,"0.84 [0.78, 0.92]",0.84,0.78,0.92
+(f) Direct term c·Q(t) in the observation equation (common events),SMR00,τ ratio with,"0.84 [0.77, 0.91]",0.84,0.77,0.91
+(f) Direct term c·Q(t) in the observation equation (common events),SMR00,"c, low / high (nT (mV/m)⁻¹)",1.11 / 0.88,,,
+(f) Direct term c·Q(t) in the observation equation (common events),SMR06,τ ratio without,"0.87 [0.78, 0.96]",0.87,0.78,0.96
+(f) Direct term c·Q(t) in the observation equation (common events),SMR06,τ ratio with,"0.88 [0.80, 0.98]",0.88,0.80,0.98
+(f) Direct term c·Q(t) in the observation equation (common events),SMR06,"c, low / high (nT (mV/m)⁻¹)",0.45 / 0.66,,,
+(f) Direct term c·Q(t) in the observation equation (common events),SMR12,τ ratio without,"0.65 [0.58, 0.73]",0.65,0.58,0.73
+(f) Direct term c·Q(t) in the observation equation (common events),SMR12,τ ratio with,"0.64 [0.57, 0.72]",0.64,0.57,0.72
+(f) Direct term c·Q(t) in the observation equation (common events),SMR12,"c, low / high (nT (mV/m)⁻¹)",0.22 / 0.07,,,
+(f) Direct term c·Q(t) in the observation equation (common events),SMR18,τ ratio without,"0.71 [0.66, 0.77]",0.71,0.66,0.77
+(f) Direct term c·Q(t) in the observation equation (common events),SMR18,τ ratio with,"0.69 [0.63, 0.76]",0.69,0.63,0.76
+(f) Direct term c·Q(t) in the observation equation (common events),SMR18,"c, low / high (nT (mV/m)⁻¹)",0.96 / 0.49,,,
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)",No lagged term,τ ratio,"0.75 [0.70, 0.81]",0.75,0.70,0.81
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)",No lagged term,ΔSSE,+0.0%,+0.0,,
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 3 h, all sectors",τ ratio,"0.79 [0.75, 0.84]",0.79,0.75,0.84
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 3 h, all sectors",ΔSSE,−4.6%,-4.6,,
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 6 h, all sectors",τ ratio,"0.79 [0.69, 0.87]",0.79,0.69,0.87
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 6 h, all sectors",ΔSSE,−1.4%,-1.4,,
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 9 h, all sectors",τ ratio,"0.54 [0.47, 0.62]",0.54,0.47,0.62
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 9 h, all sectors",ΔSSE,−0.3%,-0.3,,
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 12 h, all sectors",τ ratio,"0.61 [0.55, 0.69]",0.61,0.55,0.69
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 12 h, all sectors",ΔSSE,−0.6%,-0.6,,
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 3 h, noon and dusk only",τ ratio,"0.72 [0.66, 0.78]",0.72,0.66,0.78
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 3 h, noon and dusk only",ΔSSE,−1.9%,-1.9,,
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 6 h, noon and dusk only",τ ratio,"0.71 [0.65, 0.77]",0.71,0.65,0.77
+"(g) Joint model of the four sectors with one α and one τ per tercile and a lagged term d_s(K∗Q) (2,056 and 2,047 events; B = 500)","Lagged term peaking at 6 h, noon and dusk only",ΔSSE,−0.3%,-0.3,,
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 00 MLT sector (3 h)",Low activity,"+6.0 [+5.5, +6.7]",+6.0,+5.5,+6.7
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 00 MLT sector (3 h)",High activity,"+2.0 [+1.0, +2.6]",+2.0,+1.0,+2.6
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 00 MLT sector (3 h)",High − low,"−4.1 [−5.3, −3.3]",-4.1,-5.3,-3.3
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 06 MLT sector (3 h)",Low activity,"+12.4 [+11.9, +13.0]",+12.4,+11.9,+13.0
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 06 MLT sector (3 h)",High activity,"+9.1 [+8.1, +9.7]",+9.1,+8.1,+9.7
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 06 MLT sector (3 h)",High − low,"−3.3 [−4.5, −2.6]",-3.3,-4.5,-2.6
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 12 MLT sector (3 h)",Low activity,"+6.4 [+5.8, +7.1]",+6.4,+5.8,+7.1
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 12 MLT sector (3 h)",High activity,"+4.4 [+3.4, +5.0]",+4.4,+3.4,+5.0
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 12 MLT sector (3 h)",High − low,"−2.1 [−3.2, −1.2]",-2.1,-3.2,-1.2
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 18 MLT sector (3 h)",Low activity,"+0.1 [−0.5, +0.8]",+0.1,-0.5,+0.8
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 18 MLT sector (3 h)",High activity,"−1.8 [−2.8, −1.1]",-1.8,-2.8,-1.1
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)","d, 18 MLT sector (3 h)",High − low,"−1.9 [−3.1, −1.0]",-1.9,-3.1,-1.0
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Noon − midnight (3 h),Low activity,"+0.4 [−0.2, +0.9]",+0.4,-0.2,+0.9
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Noon − midnight (3 h),High activity,"+2.4 [+1.9, +2.9]",+2.4,+1.9,+2.9
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Noon − midnight (3 h),High − low,"+2.0 [+1.3, +2.7]",+2.0,+1.3,+2.7
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Dusk − dawn (3 h),Low activity,"−12.3 [−12.8, −11.8]",-12.3,-12.8,-11.8
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Dusk − dawn (3 h),High activity,"−10.9 [−11.3, −10.4]",-10.9,-11.3,-10.4
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Dusk − dawn (3 h),High − low,"+1.5 [+0.7, +2.1]",+1.5,+0.7,+2.1
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Mean of noon and dusk − mean of midnight and dawn (3 h),Low activity,"−6.0 [−6.3, −5.6]",-6.0,-6.3,-5.6
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Mean of noon and dusk − mean of midnight and dawn (3 h),High activity,"−4.2 [−4.5, −3.9]",-4.2,-4.5,-3.9
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Mean of noon and dusk − mean of midnight and dawn (3 h),High − low,"+1.7 [+1.2, +2.2]",+1.7,+1.2,+2.2
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Noon − midnight (6 h),Low activity,"−0.6 [−1.3, +0.0]",-0.6,-1.3,+0.0
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Noon − midnight (6 h),High activity,"+0.7 [+0.2, +1.3]",+0.7,+0.2,+1.3
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Noon − midnight (6 h),High − low,"+1.4 [+0.5, +2.3]",+1.4,+0.5,+2.3
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Dusk − dawn (6 h),Low activity,"−6.6 [−7.4, −5.8]",-6.6,-7.4,-5.8
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Dusk − dawn (6 h),High activity,"−6.1 [−6.8, −5.3]",-6.1,-6.8,-5.3
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Dusk − dawn (6 h),High − low,"+0.5 [−0.5, +1.6]",+0.5,-0.5,+1.6
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Mean of noon and dusk − mean of midnight and dawn (6 h),Low activity,"−3.6 [−4.1, −3.1]",-3.6,-4.1,-3.1
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Mean of noon and dusk − mean of midnight and dawn (6 h),High activity,"−2.7 [−3.1, −2.2]",-2.7,-3.1,-2.2
+"(h) Lagged term by sector and its contrasts between sectors (nT (mV/m)⁻¹; point estimate and 95% CI, B = 500)",Mean of noon and dusk − mean of midnight and dawn (6 h),High − low,"+0.9 [+0.2, +1.7]",+0.9,+0.2,+1.7

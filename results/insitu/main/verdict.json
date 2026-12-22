@@ -1,0 +1,29 @@
+{
+ "holm_p": {
+  "K1": 0.0,
+  "K4": 0.166,
+  "K3": 0.197
+ },
+ "raw_p": {
+  "K1": 0.0,
+  "K3": 0.197,
+  "K4": 0.083
+ },
+ "K1_peak": "pos",
+ "K3_ion": "null",
+ "K4_F3_deeper": false,
+ "K2_pos_any(ion,O)": false,
+ "K2_null": false,
+ "O_share_K3": 0.7182188026851971,
+ "K5_matched_fraction": -0.32073845747079266,
+ "K5_vanish": true,
+ "K5_persist": false,
+ "K3_MDE": 0.7257625482940906,
+ "closure_SMR_closes": true,
+ "closure_SMR_fails": false,
+ "A_prime_supported": false,
+ "P_supported": false,
+ "both_partition": false,
+ "none_outside_L3_6": false,
+ "inconclusive": true
+}

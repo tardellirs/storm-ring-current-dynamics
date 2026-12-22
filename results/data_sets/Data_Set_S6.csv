@@ -1,0 +1,111 @@
+subtable,row,column,value,estimate,ci95_lower,ci95_upper
+(a) Controls on the post-forcing solar wind (τ ratio),All events,SMR,"0.77 [0.70, 0.84]",0.77,0.70,0.84
+(a) Controls on the post-forcing solar wind (τ ratio),All events,SYM-H,"0.76 [0.70, 0.83]",0.76,0.70,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),All events,Dst,"0.82 [0.76, 0.89]",0.82,0.76,0.89
+(a) Controls on the post-forcing solar wind (τ ratio),"Events with covariates, 10–48 h after forcing",SMR,"0.77 [0.71, 0.83]",0.77,0.71,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),"Events with covariates, 10–48 h after forcing",SYM-H,"0.76 [0.70, 0.83]",0.76,0.70,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),"Events with covariates, 10–48 h after forcing",Dst,"0.82 [0.76, 0.88]",0.82,0.76,0.88
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of speed, 10–48 h after forcing, pooled",SMR,"0.76 [0.70, 0.83]",0.76,0.70,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of speed, 10–48 h after forcing, pooled",SYM-H,"0.76 [0.69, 0.83]",0.76,0.69,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of speed, 10–48 h after forcing, pooled",Dst,"0.82 [0.75, 0.88]",0.82,0.75,0.88
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of pressure, 10–48 h after forcing, pooled",SMR,"0.77 [0.72, 0.84]",0.77,0.72,0.84
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of pressure, 10–48 h after forcing, pooled",SYM-H,"0.77 [0.71, 0.83]",0.77,0.71,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of pressure, 10–48 h after forcing, pooled",Dst,"0.83 [0.77, 0.89]",0.83,0.77,0.89
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of VBs, 10–48 h after forcing, pooled",SMR,"0.80 [0.73, 0.86]",0.80,0.73,0.86
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of VBs, 10–48 h after forcing, pooled",SYM-H,"0.78 [0.72, 0.86]",0.78,0.72,0.86
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of VBs, 10–48 h after forcing, pooled",Dst,"0.84 [0.77, 0.90]",0.84,0.77,0.90
+(a) Controls on the post-forcing solar wind (τ ratio),"Speed × pressure (9 cells), 10–48 h after forcing, pooled",SMR,"0.75 [0.69, 0.82]",0.75,0.69,0.82
+(a) Controls on the post-forcing solar wind (τ ratio),"Speed × pressure (9 cells), 10–48 h after forcing, pooled",SYM-H,"0.76 [0.70, 0.83]",0.76,0.70,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),"Speed × pressure (9 cells), 10–48 h after forcing, pooled",Dst,"0.82 [0.76, 0.88]",0.82,0.76,0.88
+(a) Controls on the post-forcing solar wind (τ ratio),"Inverse-probability weighting, 10–48 h after forcing",SMR,"0.73 [0.67, 0.79]",0.73,0.67,0.79
+(a) Controls on the post-forcing solar wind (τ ratio),"Inverse-probability weighting, 10–48 h after forcing",SYM-H,"0.72 [0.65, 0.79]",0.72,0.65,0.79
+(a) Controls on the post-forcing solar wind (τ ratio),"Inverse-probability weighting, 10–48 h after forcing",Dst,"0.78 [0.72, 0.84]",0.78,0.72,0.84
+(a) Controls on the post-forcing solar wind (τ ratio),"Matched 1:1, 10–48 h after forcing",SMR,"0.72 [0.67, 0.78]",0.72,0.67,0.78
+(a) Controls on the post-forcing solar wind (τ ratio),"Matched 1:1, 10–48 h after forcing",SYM-H,"0.71 [0.66, 0.78]",0.71,0.66,0.78
+(a) Controls on the post-forcing solar wind (τ ratio),"Matched 1:1, 10–48 h after forcing",Dst,"0.75 [0.69, 0.81]",0.75,0.69,0.81
+(a) Controls on the post-forcing solar wind (τ ratio),"Events with covariates, fit window after forcing",SMR,"0.77 [0.71, 0.83]",0.77,0.71,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),"Events with covariates, fit window after forcing",SYM-H,"0.76 [0.69, 0.84]",0.76,0.69,0.84
+(a) Controls on the post-forcing solar wind (τ ratio),"Events with covariates, fit window after forcing",Dst,"0.81 [0.75, 0.88]",0.81,0.75,0.88
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of speed, fit window after forcing, pooled",SMR,"0.78 [0.72, 0.84]",0.78,0.72,0.84
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of speed, fit window after forcing, pooled",SYM-H,"0.78 [0.71, 0.84]",0.78,0.71,0.84
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of speed, fit window after forcing, pooled",Dst,"0.83 [0.76, 0.89]",0.83,0.76,0.89
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of pressure, fit window after forcing, pooled",SMR,"0.78 [0.72, 0.84]",0.78,0.72,0.84
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of pressure, fit window after forcing, pooled",SYM-H,"0.77 [0.70, 0.85]",0.77,0.70,0.85
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of pressure, fit window after forcing, pooled",Dst,"0.83 [0.76, 0.90]",0.83,0.76,0.90
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of VBs, fit window after forcing, pooled",SMR,"0.80 [0.74, 0.87]",0.80,0.74,0.87
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of VBs, fit window after forcing, pooled",SYM-H,"0.79 [0.73, 0.86]",0.79,0.73,0.86
+(a) Controls on the post-forcing solar wind (τ ratio),"Thirds of VBs, fit window after forcing, pooled",Dst,"0.84 [0.78, 0.91]",0.84,0.78,0.91
+(a) Controls on the post-forcing solar wind (τ ratio),"Speed × pressure (9 cells), fit window after forcing, pooled",SMR,"0.79 [0.73, 0.85]",0.79,0.73,0.85
+(a) Controls on the post-forcing solar wind (τ ratio),"Speed × pressure (9 cells), fit window after forcing, pooled",SYM-H,"0.80 [0.74, 0.87]",0.80,0.74,0.87
+(a) Controls on the post-forcing solar wind (τ ratio),"Speed × pressure (9 cells), fit window after forcing, pooled",Dst,"0.86 [0.79, 0.93]",0.86,0.79,0.93
+(a) Controls on the post-forcing solar wind (τ ratio),"Inverse-probability weighting, fit window after forcing",SMR,"0.78 [0.72, 0.84]",0.78,0.72,0.84
+(a) Controls on the post-forcing solar wind (τ ratio),"Inverse-probability weighting, fit window after forcing",SYM-H,"0.76 [0.71, 0.83]",0.76,0.71,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),"Inverse-probability weighting, fit window after forcing",Dst,"0.81 [0.74, 0.88]",0.81,0.74,0.88
+(a) Controls on the post-forcing solar wind (τ ratio),"Matched 1:1, fit window after forcing",SMR,"0.75 [0.70, 0.82]",0.75,0.70,0.82
+(a) Controls on the post-forcing solar wind (τ ratio),"Matched 1:1, fit window after forcing",SYM-H,"0.74 [0.67, 0.81]",0.74,0.67,0.81
+(a) Controls on the post-forcing solar wind (τ ratio),"Matched 1:1, fit window after forcing",Dst,"0.80 [0.73, 0.86]",0.80,0.73,0.86
+(a) Controls on the post-forcing solar wind (τ ratio),Weighting on 12 covariates (post-forcing and forcing),SMR,"0.69 [0.62, 0.77]",0.69,0.62,0.77
+(a) Controls on the post-forcing solar wind (τ ratio),Weighting on 12 covariates (post-forcing and forcing),SYM-H,"0.74 [0.67, 0.83]",0.74,0.67,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),Weighting on 12 covariates (post-forcing and forcing),Dst,"0.76 [0.69, 0.83]",0.76,0.69,0.83
+(a) Controls on the post-forcing solar wind (τ ratio),"Per-event regression of log τ, no covariates",SMR,"0.89 [0.84, 0.93]",0.89,0.84,0.93
+(a) Controls on the post-forcing solar wind (τ ratio),"Per-event regression of log τ, no covariates",SYM-H,"0.89 [0.84, 0.93]",0.89,0.84,0.93
+(a) Controls on the post-forcing solar wind (τ ratio),"Per-event regression of log τ, no covariates",Dst,"0.94 [0.89, 0.99]",0.94,0.89,0.99
+(a) Controls on the post-forcing solar wind (τ ratio),"Per-event regression, forcing and 10–48 h covariates",SMR,"0.85 [0.81, 0.89]",0.85,0.81,0.89
+(a) Controls on the post-forcing solar wind (τ ratio),"Per-event regression, forcing and 10–48 h covariates",SYM-H,"0.87 [0.82, 0.92]",0.87,0.82,0.92
+(a) Controls on the post-forcing solar wind (τ ratio),"Per-event regression, forcing and 10–48 h covariates",Dst,"0.91 [0.87, 0.96]",0.91,0.87,0.96
+(a) Controls on the post-forcing solar wind (τ ratio),"Per-event regression, forcing, 10–48 h and window covariates",SMR,"0.84 [0.79, 0.88]",0.84,0.79,0.88
+(a) Controls on the post-forcing solar wind (τ ratio),"Per-event regression, forcing, 10–48 h and window covariates",SYM-H,"0.83 [0.79, 0.89]",0.83,0.79,0.89
+(a) Controls on the post-forcing solar wind (τ ratio),"Per-event regression, forcing, 10–48 h and window covariates",Dst,"0.91 [0.86, 0.97]",0.91,0.86,0.97
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)",Median difference,SMR,"+3.8 [+2.0, +5.2]",+3.8,+2.0,+5.2
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)",Median difference,SYM-H,"+4.2 [+2.3, +6.0]",+4.2,+2.3,+6.0
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)",Median difference,Dst,"+3.3 [+1.5, +5.7]",+3.3,+1.5,+5.7
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)",Mean difference,SMR,"+4.7 [+2.7, +6.7]",+4.7,+2.7,+6.7
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)",Mean difference,SYM-H,"+4.9 [+2.7, +6.8]",+4.9,+2.7,+6.8
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)",Mean difference,Dst,"+4.5 [+2.2, +6.5]",+4.5,+2.2,+6.5
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)","Regression with speed, pressure and VBs at 10–48 h",SMR,"+4.7 [+2.9, +7.0]",+4.7,+2.9,+7.0
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)","Regression with speed, pressure and VBs at 10–48 h",SYM-H,"+5.0 [+3.0, +6.9]",+5.0,+3.0,+6.9
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)","Regression with speed, pressure and VBs at 10–48 h",Dst,"+4.5 [+2.3, +6.6]",+4.5,+2.3,+6.6
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)",Inverse-probability weighting on the same covariates,SMR,"+4.7 [+2.6, +6.9]",+4.7,+2.6,+6.9
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)",Inverse-probability weighting on the same covariates,SYM-H,"+5.0 [+2.8, +7.0]",+5.0,+2.8,+7.0
+"(b) Late rise (late level 24–48 h after forcing minus pre-event level), high minus low activity, nT (484 and 237 events without further forcing in SMR)",Inverse-probability weighting on the same covariates,Dst,"+4.5 [+2.2, +6.5]",+4.5,+2.2,+6.5
+(c) Injection terms (one τ for all terms; free level),Q = VBs,"τ ratio, SMR","0.77 [0.71, 0.84]",0.77,0.71,0.84
+(c) Injection terms (one τ for all terms; free level),Q = VBs,"τ low / high (h), SMR",7.1 / 9.3,,,
+(c) Injection terms (one τ for all terms; free level),Q = VBs,"τ ratio, SYM-H","0.76 [0.70, 0.83]",0.76,0.70,0.83
+(c) Injection terms (one τ for all terms; free level),Q = VBs,"τ ratio, Dst","0.82 [0.76, 0.88]",0.82,0.76,0.88
+(c) Injection terms (one τ for all terms; free level),Separate α during forcing and recovery,"τ ratio, SMR","0.77 [0.71, 0.84]",0.77,0.71,0.84
+(c) Injection terms (one τ for all terms; free level),Separate α during forcing and recovery,"τ low / high (h), SMR",7.2 / 9.3,,,
+(c) Injection terms (one τ for all terms; free level),Separate α during forcing and recovery,"τ ratio, SYM-H","0.76 [0.70, 0.84]",0.76,0.70,0.84
+(c) Injection terms (one τ for all terms; free level),Separate α during forcing and recovery,"τ ratio, Dst","0.82 [0.76, 0.89]",0.82,0.76,0.89
+(c) Injection terms (one τ for all terms; free level),+ viscous term (V/400)²,"τ ratio, SMR","0.71 [0.65, 0.76]",0.71,0.65,0.76
+(c) Injection terms (one τ for all terms; free level),+ viscous term (V/400)²,"τ low / high (h), SMR",6.0 / 8.5,,,
+(c) Injection terms (one τ for all terms; free level),+ viscous term (V/400)²,"τ ratio, SYM-H","0.70 [0.64, 0.77]",0.70,0.64,0.77
+(c) Injection terms (one τ for all terms; free level),+ viscous term (V/400)²,"τ ratio, Dst","0.77 [0.71, 0.83]",0.77,0.71,0.83
+(c) Injection terms (one τ for all terms; free level),+ viscous term √(N/5)(V/400)²,"τ ratio, SMR","0.72 [0.67, 0.78]",0.72,0.67,0.78
+(c) Injection terms (one τ for all terms; free level),+ viscous term √(N/5)(V/400)²,"τ low / high (h), SMR",6.2 / 8.5,,,
+(c) Injection terms (one τ for all terms; free level),+ northward term V·B_N,"τ ratio, SMR","0.77 [0.71, 0.83]",0.77,0.71,0.83
+(c) Injection terms (one τ for all terms; free level),+ northward term V·B_N,"τ low / high (h), SMR",7.1 / 9.2,,,
+(c) Injection terms (one τ for all terms; free level),+ northward term V·B_N,"τ ratio, SYM-H","0.76 [0.70, 0.83]",0.76,0.70,0.83
+(c) Injection terms (one τ for all terms; free level),+ northward term V·B_N,"τ ratio, Dst","0.82 [0.76, 0.89]",0.82,0.76,0.89
+(c) Injection terms (one τ for all terms; free level),+ constant source in the recovery,"τ ratio, SMR","0.77 [0.72, 0.83]",0.77,0.72,0.83
+(c) Injection terms (one τ for all terms; free level),+ constant source in the recovery,"τ low / high (h), SMR",7.1 / 9.3,,,
+(c) Injection terms (one τ for all terms; free level),+ viscous term in the recovery,"τ ratio, SMR","0.76 [0.71, 0.82]",0.76,0.71,0.82
+(c) Injection terms (one τ for all terms; free level),+ viscous term in the recovery,"τ low / high (h), SMR",7.0 / 9.2,,,
+(c) Injection terms (one τ for all terms; free level),+ viscous term in the recovery,"τ ratio, SYM-H","0.75 [0.69, 0.82]",0.75,0.69,0.82
+(c) Injection terms (one τ for all terms; free level),+ viscous term in the recovery,"τ ratio, Dst","0.80 [0.75, 0.87]",0.80,0.75,0.87
+(c) Injection terms (one τ for all terms; free level),Separate α + viscous term in the recovery,"τ ratio, SMR","0.75 [0.69, 0.81]",0.75,0.69,0.81
+(c) Injection terms (one τ for all terms; free level),Separate α + viscous term in the recovery,"τ low / high (h), SMR",6.8 / 9.1,,,
+(c) Injection terms (one τ for all terms; free level),Separate α + viscous term in the recovery,"τ ratio, SYM-H","0.74 [0.69, 0.81]",0.74,0.69,0.81
+(c) Injection terms (one τ for all terms; free level),Separate α + viscous term in the recovery,"τ ratio, Dst","0.79 [0.74, 0.86]",0.79,0.74,0.86
+(c) Injection terms (one τ for all terms; free level),+ term proportional to SML,"τ ratio, SMR","0.72 [0.67, 0.78]",0.72,0.67,0.78
+(c) Injection terms (one τ for all terms; free level),+ term proportional to SML,"τ low / high (h), SMR",5.8 / 8.0,,,
+(c) Injection terms (one τ for all terms; free level),Post-forcing interval only,"τ ratio, SMR","0.72 [0.66, 0.79]",0.72,0.66,0.79
+(c) Injection terms (one τ for all terms; free level),Post-forcing interval only,"τ low / high (h), SMR",8.2 / 11.4,,,
+(c) Injection terms (one τ for all terms; free level),Post-forcing interval only,"τ ratio, SYM-H","0.69 [0.62, 0.79]",0.69,0.62,0.79
+(c) Injection terms (one τ for all terms; free level),Post-forcing interval only,"τ ratio, Dst","0.77 [0.69, 0.85]",0.77,0.69,0.85
+(c) Injection terms (one τ for all terms; free level),Post-forcing interval only + viscous term,"τ ratio, SMR","0.66 [0.58, 0.74]",0.66,0.58,0.74
+(c) Injection terms (one τ for all terms; free level),Post-forcing interval only + viscous term,"τ low / high (h), SMR",6.3 / 9.6,,,
+(c) Injection terms (one τ for all terms; free level),Post-forcing interval only + viscous term,"τ ratio, SYM-H","0.63 [0.56, 0.72]",0.63,0.56,0.72
+(c) Injection terms (one τ for all terms; free level),Post-forcing interval only + viscous term,"τ ratio, Dst","0.71 [0.65, 0.80]",0.71,0.65,0.80
+(c) Injection terms (one τ for all terms; free level),Loss rate linear in VBs: τ at zero driving,"τ ratio, SMR","0.72 [0.65, 0.78]",0.72,0.65,0.78
+(c) Injection terms (one τ for all terms; free level),Loss rate linear in VBs: τ at zero driving,"τ low / high (h), SMR",7.3 / 10.3,,,
+(c) Injection terms (one τ for all terms; free level),Loss rate linear in VBs: τ at 1 mV/m,"τ ratio, SMR","0.77 [0.71, 0.83]",0.77,0.71,0.83

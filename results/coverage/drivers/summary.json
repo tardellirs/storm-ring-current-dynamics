@@ -1,0 +1,72 @@
+{
+ "truth": {
+  "VBs": [
+   -3.308034822309391,
+   7.077574233864172,
+   8.519006751964561
+  ],
+  "dPhiP": [
+   -0.32861687322506244,
+   7.713957097842106,
+   13.113846867356282
+  ]
+ },
+ "summary": {
+  "n": {
+   "dphip_vbs": 32,
+   "vbsP_vbs": 32,
+   "vbs_dphip": 32,
+   "vbs_vbs": 32
+  },
+  "sir_med": {
+   "dphip_vbs": 1.2563,
+   "vbsP_vbs": 0.9937,
+   "vbs_dphip": 0.7152,
+   "vbs_vbs": 0.9846
+  },
+  "sir_cover": {
+   "dphip_vbs": 0.0625,
+   "vbsP_vbs": 1.0,
+   "vbs_dphip": 0.0,
+   "vbs_vbs": 0.9062
+  },
+  "sheath_med": {
+   "dphip_vbs": 1.4096,
+   "vbsP_vbs": 1.0057,
+   "vbs_dphip": 0.7003,
+   "vbs_vbs": 1.0069
+  },
+  "sheath_cover": {
+   "dphip_vbs": 0.0312,
+   "vbsP_vbs": 1.0,
+   "vbs_dphip": 0.0312,
+   "vbs_vbs": 0.875
+  }
+ },
+ "verdicts_sir": {
+  "equal (H1)": {
+   "dphip_vbs": 0.0,
+   "vbsP_vbs": 0.66,
+   "vbs_dphip": 0.0,
+   "vbs_vbs": 0.5
+  },
+  "higher (H3)": {
+   "dphip_vbs": 0.94,
+   "vbsP_vbs": 0.0,
+   "vbs_dphip": 0.0,
+   "vbs_vbs": 0.0
+  },
+  "inconclusive": {
+   "dphip_vbs": 0.06,
+   "vbsP_vbs": 0.34,
+   "vbs_dphip": 0.0,
+   "vbs_vbs": 0.41
+  },
+  "lower (H2)": {
+   "dphip_vbs": 0.0,
+   "vbsP_vbs": 0.0,
+   "vbs_dphip": 1.0,
+   "vbs_vbs": 0.09
+  }
+ }
+}

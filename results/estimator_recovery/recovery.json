@@ -1,0 +1,145 @@
+{
+ "years": [
+  1998,
+  2001
+ ],
+ "truth": {
+  "alpha": -4.0,
+  "tau": 8.0,
+  "b": 8.0
+ },
+ "runs": [
+  {
+   "process_noise": 0.0,
+   "measurement_noise": 0.0,
+   "scenario": "A",
+   "events": 1045,
+   "output_error": {
+    "alpha_VBs": -4.0,
+    "b": 8.0,
+    "tau_h": 8.0
+   },
+   "equation_error": {
+    "alpha": -3.997,
+    "tau": 8.128,
+    "b": 7.997
+   }
+  },
+  {
+   "process_noise": 0.0,
+   "measurement_noise": 0.0,
+   "scenario": "B",
+   "events": 1045,
+   "output_error": {
+    "alpha_VBs@g1": -4.0,
+    "alpha_VBs@g2": -4.0,
+    "b@g1": 8.0,
+    "b@g2": 8.0,
+    "tau_h@g1": 8.0,
+    "tau_h@g2": 8.0
+   }
+  },
+  {
+   "process_noise": 0.0,
+   "measurement_noise": 0.0,
+   "scenario": "C",
+   "events": 1045,
+   "output_error": {
+    "alpha_VBs@g1": -4.0,
+    "alpha_VBs@g2": -4.0,
+    "b@g1": 8.0,
+    "b@g2": 8.0,
+    "tau_h@g1": 8.0,
+    "tau_h@g2": 12.0
+   }
+  },
+  {
+   "process_noise": 1.15,
+   "measurement_noise": 1.0,
+   "scenario": "A",
+   "events": 1045,
+   "output_error": {
+    "alpha_VBs": -4.01,
+    "b": 7.76,
+    "tau_h": 7.9
+   },
+   "equation_error": {
+    "alpha": -3.83,
+    "tau": 9.423,
+    "b": 8.061
+   }
+  },
+  {
+   "process_noise": 1.15,
+   "measurement_noise": 1.0,
+   "scenario": "B",
+   "events": 1045,
+   "output_error": {
+    "alpha_VBs@g1": -4.01,
+    "alpha_VBs@g2": -4.01,
+    "b@g1": 7.74,
+    "b@g2": 7.77,
+    "tau_h@g1": 7.91,
+    "tau_h@g2": 7.89
+   }
+  },
+  {
+   "process_noise": 1.15,
+   "measurement_noise": 1.0,
+   "scenario": "C",
+   "events": 1045,
+   "output_error": {
+    "alpha_VBs@g1": -4.01,
+    "alpha_VBs@g2": -4.0,
+    "b@g1": 7.74,
+    "b@g2": 7.64,
+    "tau_h@g1": 7.91,
+    "tau_h@g2": 11.82
+   }
+  },
+  {
+   "process_noise": 2.0,
+   "measurement_noise": 1.0,
+   "scenario": "A",
+   "events": 1045,
+   "output_error": {
+    "alpha_VBs": -4.02,
+    "b": 7.58,
+    "tau_h": 7.83
+   },
+   "equation_error": {
+    "alpha": -3.603,
+    "tau": 12.267,
+    "b": 8.107
+   }
+  },
+  {
+   "process_noise": 2.0,
+   "measurement_noise": 1.0,
+   "scenario": "B",
+   "events": 1045,
+   "output_error": {
+    "alpha_VBs@g1": -4.02,
+    "alpha_VBs@g2": -4.02,
+    "b@g1": 7.55,
+    "b@g2": 7.61,
+    "tau_h@g1": 7.88,
+    "tau_h@g2": 7.8
+   }
+  },
+  {
+   "process_noise": 2.0,
+   "measurement_noise": 1.0,
+   "scenario": "C",
+   "events": 1045,
+   "output_error": {
+    "alpha_VBs@g1": -4.02,
+    "alpha_VBs@g2": -4.0,
+    "b@g1": 7.55,
+    "b@g2": 7.38,
+    "tau_h@g1": 7.88,
+    "tau_h@g2": 11.67
+   }
+  }
+ ]
+}

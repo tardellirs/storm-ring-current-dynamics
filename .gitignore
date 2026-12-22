@@ -1,0 +1,9 @@
+/data
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/**/panels/
+results/**/panel/
+results/**/log.txt
+.ruff_cache/

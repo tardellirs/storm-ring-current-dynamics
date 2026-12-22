@@ -1,0 +1,24 @@
+{
+ "train_1996_2014": {
+  "n": 3293,
+  "sir_hss_fraction": 0.5548132402064986
+ },
+ "test_2015_2023": {
+  "n": 1676,
+  "balanced_accuracy": 0.8747469804479836,
+  "confusion_matrix_rows_iki_other_sir_hss": [
+   [
+    563,
+    108
+   ],
+   [
+    90,
+    915
+   ]
+  ]
+ },
+ "test_2024": {
+  "n": 162,
+  "balanced_accuracy": 0.8423713235294117
+ }
+}

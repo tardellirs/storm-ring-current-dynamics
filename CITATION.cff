@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper and the archived software."
+title: "storm-ring-current-dynamics: code and results for 'Ring Current Indices Recover for Longer at High Solar Activity'"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/tardellirs/storm-ring-current-dynamics"
+authors:
+  - family-names: Stekel
+    given-names: "Tardelli Ronan Coelho"
+    affiliation: "Federal Institute of São Paulo (IFSP), Campus Jacareí"
+    orcid: "https://orcid.org/0000-0002-3135-3656"
+keywords:
+  - ring current
+  - geomagnetic storms
+  - solar cycle
+  - solar activity
+  - solar wind-magnetosphere coupling
+  - output-error estimation
+preferred-citation:
+  type: article
+  title: "Ring Current Indices Recover for Longer at High Solar Activity: A Data-Driven Dynamical Analysis of Solar Wind Forcing Events, 1996–2026"
+  authors:
+    - family-names: Stekel
+      given-names: "Tardelli Ronan Coelho"
+      orcid: "https://orcid.org/0000-0002-3135-3656"
+  journal: "Journal of Geophysical Research: Space Physics"
+  year: 2027
+  notes: "Submitted"

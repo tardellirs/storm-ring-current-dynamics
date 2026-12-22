@@ -1,0 +1,71 @@
+{
+ "SC23": {
+  "events": 2735,
+  "counts": {
+   "sir_hss": 1315,
+   "other": 860,
+   "ambiguous": 292,
+   "icme": 198,
+   "sheath": 70
+  },
+  "share_of_all": {
+   "sir_hss": 0.4808,
+   "other": 0.3144,
+   "ambiguous": 0.1068,
+   "icme": 0.0724,
+   "sheath": 0.0256
+  },
+  "labelled_share": 0.5788,
+  "share_of_labelled": {
+   "icme": 0.1251,
+   "sheath": 0.0442,
+   "sir_hss": 0.8307
+  }
+ },
+ "SC24": {
+  "events": 1947,
+  "counts": {
+   "sir_hss": 907,
+   "other": 726,
+   "ambiguous": 169,
+   "icme": 101,
+   "sheath": 44
+  },
+  "share_of_all": {
+   "sir_hss": 0.4658,
+   "other": 0.3729,
+   "ambiguous": 0.0868,
+   "icme": 0.0519,
+   "sheath": 0.0226
+  },
+  "labelled_share": 0.5403,
+  "share_of_labelled": {
+   "icme": 0.096,
+   "sheath": 0.0418,
+   "sir_hss": 0.8622
+  }
+ },
+ "SC25": {
+  "events": 1485,
+  "counts": {
+   "sir_hss": 729,
+   "other": 595,
+   "icme": 81,
+   "ambiguous": 51,
+   "sheath": 29
+  },
+  "share_of_all": {
+   "sir_hss": 0.4909,
+   "other": 0.4007,
+   "icme": 0.0545,
+   "ambiguous": 0.0343,
+   "sheath": 0.0195
+  },
+  "labelled_share": 0.565,
+  "share_of_labelled": {
+   "icme": 0.0965,
+   "sheath": 0.0346,
+   "sir_hss": 0.8689
+  }
+ }
+}

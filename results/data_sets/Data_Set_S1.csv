@@ -1,0 +1,409 @@
+subtable,row,column,value,estimate,ci95_lower,ci95_upper
+"All events, indices and resampling",All events,Events low/high,2056/2047,,,
+"All events, indices and resampling",All events,τ ratio,"0.77 [0.71, 0.83]",0.77,0.71,0.83
+"All events, indices and resampling",All events,α ratio,"1.11 [1.05, 1.18]",1.11,1.05,1.18
+"All events, indices and resampling",All events,Gain ratio,"0.86 [0.81, 0.91]",0.86,0.81,0.91
+"All events, indices and resampling","All events, SYM-H",Events low/high,2095/2087,,,
+"All events, indices and resampling","All events, SYM-H",τ ratio,"0.76 [0.70, 0.83]",0.76,0.70,0.83
+"All events, indices and resampling","All events, SYM-H",α ratio,"1.13 [1.06, 1.20]",1.13,1.06,1.20
+"All events, indices and resampling","All events, SYM-H",Gain ratio,"0.86 [0.81, 0.92]",0.86,0.81,0.92
+"All events, indices and resampling","All events, Dst",Events low/high,2095/2087,,,
+"All events, indices and resampling","All events, Dst",τ ratio,"0.82 [0.75, 0.89]",0.82,0.75,0.89
+"All events, indices and resampling","All events, Dst",α ratio,"1.07 [1.01, 1.13]",1.07,1.01,1.13
+"All events, indices and resampling","All events, Dst",Gain ratio,"0.87 [0.82, 0.93]",0.87,0.82,0.93
+"All events, indices and resampling",Trailing 81-day F10.7,Events low/high,2057/2056,,,
+"All events, indices and resampling",Trailing 81-day F10.7,τ ratio,"0.78 [0.72, 0.85]",0.78,0.72,0.85
+"All events, indices and resampling",Trailing 81-day F10.7,α ratio,"1.11 [1.04, 1.17]",1.11,1.04,1.17
+"All events, indices and resampling",Trailing 81-day F10.7,Gain ratio,"0.86 [0.81, 0.91]",0.86,0.81,0.91
+"All events, indices and resampling",81-day block bootstrap (136 blocks),Events low/high,2056/2047,,,
+"All events, indices and resampling",81-day block bootstrap (136 blocks),τ ratio,"0.77 [0.70, 0.84]",0.77,0.70,0.84
+"All events, indices and resampling",81-day block bootstrap (136 blocks),α ratio,"1.11 [1.03, 1.20]",1.11,1.03,1.20
+"All events, indices and resampling",81-day block bootstrap (136 blocks),Gain ratio,"0.85 [0.81, 0.91]",0.85,0.81,0.91
+"All events, indices and resampling",365-day block bootstrap (31 blocks),Events low/high,2056/2047,,,
+"All events, indices and resampling",365-day block bootstrap (31 blocks),τ ratio,"0.77 [0.70, 0.84]",0.77,0.70,0.84
+"All events, indices and resampling",365-day block bootstrap (31 blocks),α ratio,"1.11 [1.03, 1.21]",1.11,1.03,1.21
+"All events, indices and resampling",365-day block bootstrap (31 blocks),Gain ratio,"0.86 [0.80, 0.91]",0.86,0.80,0.91
+Cycles and phases,Within Cycle 23,Events low/high,802/998,,,
+Cycles and phases,Within Cycle 23,τ ratio,"0.77 [0.68, 0.87]",0.77,0.68,0.87
+Cycles and phases,Within Cycle 23,α ratio,"1.17 [1.08, 1.27]",1.17,1.08,1.27
+Cycles and phases,Within Cycle 23,Gain ratio,"0.90 [0.83, 0.98]",0.90,0.83,0.98
+Cycles and phases,Within Cycle 24,Events low/high,939/249,,,
+Cycles and phases,Within Cycle 24,τ ratio,"0.78 [0.67, 0.89]",0.78,0.67,0.89
+Cycles and phases,Within Cycle 24,α ratio,"1.07 [0.98, 1.18]",1.07,0.98,1.18
+Cycles and phases,Within Cycle 24,Gain ratio,"0.84 [0.75, 0.92]",0.84,0.75,0.92
+Cycles and phases,Within Cycle 25,Events low/high,315/800,,,
+Cycles and phases,Within Cycle 25,τ ratio,"0.77 [0.63, 0.95]",0.77,0.63,0.95
+Cycles and phases,Within Cycle 25,α ratio,"1.03 [0.90, 1.19]",1.03,0.90,1.19
+Cycles and phases,Within Cycle 25,Gain ratio,"0.80 [0.68, 0.91]",0.80,0.68,0.91
+Cycles and phases,"Within Cycle 25, SYM-H",Events low/high,315/813,,,
+Cycles and phases,"Within Cycle 25, SYM-H",τ ratio,"0.86 [0.72, 1.04]",0.86,0.72,1.04
+Cycles and phases,"Within Cycle 25, SYM-H",α ratio,"0.99 [0.87, 1.13]",0.99,0.87,1.13
+Cycles and phases,"Within Cycle 25, SYM-H",Gain ratio,"0.850 [0.731, 0.998]",0.850,0.731,0.998
+Cycles and phases,Without Cycle 23,Events low/high,1254/1049,,,
+Cycles and phases,Without Cycle 23,τ ratio,"0.77 [0.69, 0.85]",0.77,0.69,0.85
+Cycles and phases,Without Cycle 23,α ratio,"1.082 [0.998, 1.176]",1.082,0.998,1.176
+Cycles and phases,Without Cycle 23,Gain ratio,"0.83 [0.76, 0.90]",0.83,0.76,0.90
+Cycles and phases,Without Cycle 24,Events low/high,1117/1798,,,
+Cycles and phases,Without Cycle 24,τ ratio,"0.77 [0.70, 0.85]",0.77,0.70,0.85
+Cycles and phases,Without Cycle 24,α ratio,"1.12 [1.04, 1.21]",1.12,1.04,1.21
+Cycles and phases,Without Cycle 24,Gain ratio,"0.87 [0.80, 0.94]",0.87,0.80,0.94
+Cycles and phases,Without Cycle 25,Events low/high,1741/1247,,,
+Cycles and phases,Without Cycle 25,τ ratio,"0.77 [0.70, 0.85]",0.77,0.70,0.85
+Cycles and phases,Without Cycle 25,α ratio,"1.13 [1.05, 1.19]",1.13,1.05,1.19
+Cycles and phases,Without Cycle 25,Gain ratio,"0.87 [0.81, 0.92]",0.87,0.81,0.92
+Cycles and phases,"Declining relative to rising phases, inside the lowest F10.7 tercile",Events low/high,1219/837 (declining/rising),,,
+Cycles and phases,"Declining relative to rising phases, inside the lowest F10.7 tercile",τ ratio,"1.06 [0.96, 1.20]",1.06,0.96,1.20
+Cycles and phases,"Declining relative to rising phases, inside the lowest F10.7 tercile",α ratio,"1.01 [0.92, 1.10]",1.01,0.92,1.10
+Cycles and phases,"Declining relative to rising phases, inside the lowest F10.7 tercile",Gain ratio,"1.08 [0.99, 1.16]",1.08,0.99,1.16
+Cycles and phases,"Declining relative to rising phases, inside the middle F10.7 tercile",Events low/high,1072/992 (declining/rising),,,
+Cycles and phases,"Declining relative to rising phases, inside the middle F10.7 tercile",τ ratio,"0.895 [0.796, 0.995]",0.895,0.796,0.995
+Cycles and phases,"Declining relative to rising phases, inside the middle F10.7 tercile",α ratio,"1.18 [1.09, 1.27]",1.18,1.09,1.27
+Cycles and phases,"Declining relative to rising phases, inside the middle F10.7 tercile",Gain ratio,"1.05 [0.96, 1.16]",1.05,0.96,1.16
+Cycles and phases,"Declining relative to rising phases, inside the highest F10.7 tercile",Events low/high,851/1196 (declining/rising),,,
+Cycles and phases,"Declining relative to rising phases, inside the highest F10.7 tercile",τ ratio,"1.01 [0.88, 1.15]",1.01,0.88,1.15
+Cycles and phases,"Declining relative to rising phases, inside the highest F10.7 tercile",α ratio,"1.03 [0.95, 1.11]",1.03,0.95,1.11
+Cycles and phases,"Declining relative to rising phases, inside the highest F10.7 tercile",Gain ratio,"1.04 [0.95, 1.15]",1.04,0.95,1.15
+Driver types,ICME and sheath,Events low/high,78/236,,,
+Driver types,ICME and sheath,τ ratio,"0.65 [0.54, 0.77]",0.65,0.54,0.77
+Driver types,ICME and sheath,α ratio,"1.22 [1.05, 1.42]",1.22,1.05,1.42
+Driver types,ICME and sheath,Gain ratio,"0.79 [0.68, 0.91]",0.79,0.68,0.91
+Driver types,SIR/HSS,Events low/high,1155/816,,,
+Driver types,SIR/HSS,τ ratio,"0.76 [0.67, 0.85]",0.76,0.67,0.85
+Driver types,SIR/HSS,α ratio,"1.16 [1.07, 1.26]",1.16,1.07,1.26
+Driver types,SIR/HSS,Gain ratio,"0.88 [0.80, 0.96]",0.88,0.80,0.96
+Solar wind speed and storms,"Storms (minimum ≥ 50 nT below the pre-event level), ≥ 24 h recovery",Events low/high,40/76,,,
+Solar wind speed and storms,"Storms (minimum ≥ 50 nT below the pre-event level), ≥ 24 h recovery",τ ratio,"0.61 [0.49, 0.79]",0.61,0.49,0.79
+Solar wind speed and storms,"Storms (minimum ≥ 50 nT below the pre-event level), ≥ 24 h recovery",α ratio,"1.17 [0.94, 1.43]",1.17,0.94,1.43
+Solar wind speed and storms,"Storms (minimum ≥ 50 nT below the pre-event level), ≥ 24 h recovery",Gain ratio,"0.71 [0.59, 0.91]",0.71,0.59,0.91
+Solar wind speed and storms,"Storms (minimum ≥ 50 nT below the pre-event level), ≥ 24 h recovery, SYM-H",Events low/high,37/74,,,
+Solar wind speed and storms,"Storms (minimum ≥ 50 nT below the pre-event level), ≥ 24 h recovery, SYM-H",τ ratio,"0.58 [0.39, 0.80]",0.58,0.39,0.80
+Solar wind speed and storms,"Storms (minimum ≥ 50 nT below the pre-event level), ≥ 24 h recovery, SYM-H",α ratio,"1.26 [0.95, 1.71]",1.26,0.95,1.71
+Solar wind speed and storms,"Storms (minimum ≥ 50 nT below the pre-event level), ≥ 24 h recovery, SYM-H",Gain ratio,"0.72 [0.57, 0.94]",0.72,0.57,0.94
+Solar wind speed and storms,Slowest solar wind third,Events low/high,699/750,,,
+Solar wind speed and storms,Slowest solar wind third,τ ratio,"0.866 [0.770, 0.998]",0.866,0.770,0.998
+Solar wind speed and storms,Slowest solar wind third,α ratio,"0.95 [0.87, 1.04]",0.95,0.87,1.04
+Solar wind speed and storms,Slowest solar wind third,Gain ratio,"0.82 [0.74, 0.92]",0.82,0.74,0.92
+Solar wind speed and storms,"Slowest solar wind third, SYM-H",Events low/high,714/761,,,
+Solar wind speed and storms,"Slowest solar wind third, SYM-H",τ ratio,"0.92 [0.81, 1.06]",0.92,0.81,1.06
+Solar wind speed and storms,"Slowest solar wind third, SYM-H",α ratio,"0.93 [0.85, 1.01]",0.93,0.85,1.01
+Solar wind speed and storms,"Slowest solar wind third, SYM-H",Gain ratio,"0.86 [0.77, 0.98]",0.86,0.77,0.98
+Solar wind speed and storms,Middle solar wind speed third,Events low/high,612/726,,,
+Solar wind speed and storms,Middle solar wind speed third,τ ratio,"0.79 [0.69, 0.90]",0.79,0.69,0.90
+Solar wind speed and storms,Middle solar wind speed third,α ratio,"1.20 [1.09, 1.33]",1.20,1.09,1.33
+Solar wind speed and storms,Middle solar wind speed third,Gain ratio,"0.95 [0.86, 1.04]",0.95,0.86,1.04
+Solar wind speed and storms,Fastest solar wind third,Events low/high,745/571,,,
+Solar wind speed and storms,Fastest solar wind third,τ ratio,"0.64 [0.57, 0.74]",0.64,0.57,0.74
+Solar wind speed and storms,Fastest solar wind third,α ratio,"1.27 [1.14, 1.40]",1.27,1.14,1.40
+Solar wind speed and storms,Fastest solar wind third,Gain ratio,"0.81 [0.74, 0.90]",0.81,0.74,0.90
+Universal time,Forcing ending 00–06 UT,Events low/high,507/559,,,
+Universal time,Forcing ending 00–06 UT,τ ratio,"0.77 [0.67, 0.89]",0.77,0.67,0.89
+Universal time,Forcing ending 00–06 UT,α ratio,"1.06 [0.95, 1.19]",1.06,0.95,1.19
+Universal time,Forcing ending 00–06 UT,Gain ratio,"0.82 [0.74, 0.92]",0.82,0.74,0.92
+Universal time,Forcing ending 06–12 UT,Events low/high,541/453,,,
+Universal time,Forcing ending 06–12 UT,τ ratio,"0.71 [0.58, 0.84]",0.71,0.58,0.84
+Universal time,Forcing ending 06–12 UT,α ratio,"1.20 [1.07, 1.36]",1.20,1.07,1.36
+Universal time,Forcing ending 06–12 UT,Gain ratio,"0.85 [0.75, 0.95]",0.85,0.75,0.95
+Universal time,Forcing ending 12–18 UT,Events low/high,535/544,,,
+Universal time,Forcing ending 12–18 UT,τ ratio,"0.73 [0.62, 0.85]",0.73,0.62,0.85
+Universal time,Forcing ending 12–18 UT,α ratio,"1.08 [0.97, 1.21]",1.08,0.97,1.21
+Universal time,Forcing ending 12–18 UT,Gain ratio,"0.79 [0.69, 0.89]",0.79,0.69,0.89
+Universal time,Forcing ending 18–24 UT,Events low/high,473/491,,,
+Universal time,Forcing ending 18–24 UT,τ ratio,"0.87 [0.74, 1.03]",0.87,0.74,1.03
+Universal time,Forcing ending 18–24 UT,α ratio,"1.127 [1.003, 1.262]",1.127,1.003,1.262
+Universal time,Forcing ending 18–24 UT,Gain ratio,"0.98 [0.86, 1.11]",0.98,0.86,1.11
+Local time sectors,Night-side sectors (mean of SMR00 and SMR06),Events low/high,2056/2047,,,
+Local time sectors,Night-side sectors (mean of SMR00 and SMR06),τ ratio,"0.87 [0.79, 0.94]",0.87,0.79,0.94
+Local time sectors,Night-side sectors (mean of SMR00 and SMR06),α ratio,"0.93 [0.87, 0.99]",0.93,0.87,0.99
+Local time sectors,Night-side sectors (mean of SMR00 and SMR06),Gain ratio,"0.81 [0.75, 0.86]",0.81,0.75,0.86
+Local time sectors,"Noon sector (SMR12), May–Aug",Events low/high,608/528,,,
+Local time sectors,"Noon sector (SMR12), May–Aug",τ ratio,"0.71 [0.58, 0.85]",0.71,0.58,0.85
+Local time sectors,"Noon sector (SMR12), May–Aug",α ratio,"1.20 [1.05, 1.36]",1.20,1.05,1.36
+Local time sectors,"Noon sector (SMR12), May–Aug",Gain ratio,"0.85 [0.73, 0.96]",0.85,0.73,0.96
+Local time sectors,"Noon sector (SMR12), equinox months",Events low/high,780/613,,,
+Local time sectors,"Noon sector (SMR12), equinox months",τ ratio,"0.57 [0.47, 0.69]",0.57,0.47,0.69
+Local time sectors,"Noon sector (SMR12), equinox months",α ratio,"1.46 [1.30, 1.63]",1.46,1.30,1.63
+Local time sectors,"Noon sector (SMR12), equinox months",Gain ratio,"0.83 [0.75, 0.93]",0.83,0.75,0.93
+Local time sectors,"Noon sector (SMR12), Nov–Feb",Events low/high,668/906,,,
+Local time sectors,"Noon sector (SMR12), Nov–Feb",τ ratio,"0.70 [0.56, 0.84]",0.70,0.56,0.84
+Local time sectors,"Noon sector (SMR12), Nov–Feb",α ratio,"1.25 [1.10, 1.43]",1.25,1.10,1.43
+Local time sectors,"Noon sector (SMR12), Nov–Feb",Gain ratio,"0.87 [0.77, 0.99]",0.87,0.77,0.99
+Prior activity and isolation,"Quietest third of index level, previous 3 days",Events low/high,502/778,,,
+Prior activity and isolation,"Quietest third of index level, previous 3 days",τ ratio,"0.77 [0.64, 0.92]",0.77,0.64,0.92
+Prior activity and isolation,"Quietest third of index level, previous 3 days",α ratio,"1.16 [1.03, 1.31]",1.16,1.03,1.31
+Prior activity and isolation,"Quietest third of index level, previous 3 days",Gain ratio,"0.89 [0.81, 0.99]",0.89,0.81,0.99
+Prior activity and isolation,"Middle third of index level, previous 3 days",Events low/high,754/606,,,
+Prior activity and isolation,"Middle third of index level, previous 3 days",τ ratio,"0.80 [0.69, 0.90]",0.80,0.69,0.90
+Prior activity and isolation,"Middle third of index level, previous 3 days",α ratio,"1.08 [0.97, 1.18]",1.08,0.97,1.18
+Prior activity and isolation,"Middle third of index level, previous 3 days",Gain ratio,"0.86 [0.78, 0.96]",0.86,0.78,0.96
+Prior activity and isolation,"Most active third of index level, previous 3 days",Events low/high,800/663,,,
+Prior activity and isolation,"Most active third of index level, previous 3 days",τ ratio,"0.78 [0.69, 0.90]",0.78,0.69,0.90
+Prior activity and isolation,"Most active third of index level, previous 3 days",α ratio,"1.07 [0.98, 1.16]",1.07,0.98,1.16
+Prior activity and isolation,"Most active third of index level, previous 3 days",Gain ratio,"0.84 [0.75, 0.93]",0.84,0.75,0.93
+Prior activity and isolation,"Quietest third of index level, previous 7 days",Events low/high,460/792,,,
+Prior activity and isolation,"Quietest third of index level, previous 7 days",τ ratio,"0.75 [0.66, 0.85]",0.75,0.66,0.85
+Prior activity and isolation,"Quietest third of index level, previous 7 days",α ratio,"1.16 [1.05, 1.27]",1.16,1.05,1.27
+Prior activity and isolation,"Quietest third of index level, previous 7 days",Gain ratio,"0.87 [0.78, 0.95]",0.87,0.78,0.95
+Prior activity and isolation,"Quietest third of index level, previous 7 days, SYM-H",Events low/high,384/923,,,
+Prior activity and isolation,"Quietest third of index level, previous 7 days, SYM-H",τ ratio,"0.77 [0.64, 0.93]",0.77,0.64,0.93
+Prior activity and isolation,"Quietest third of index level, previous 7 days, SYM-H",α ratio,"1.20 [1.05, 1.38]",1.20,1.05,1.38
+Prior activity and isolation,"Quietest third of index level, previous 7 days, SYM-H",Gain ratio,"0.92 [0.82, 1.03]",0.92,0.82,1.03
+Prior activity and isolation,"Middle third of index level, previous 7 days",Events low/high,755/594,,,
+Prior activity and isolation,"Middle third of index level, previous 7 days",τ ratio,"0.77 [0.67, 0.87]",0.77,0.67,0.87
+Prior activity and isolation,"Middle third of index level, previous 7 days",α ratio,"1.08 [0.99, 1.20]",1.08,0.99,1.20
+Prior activity and isolation,"Middle third of index level, previous 7 days",Gain ratio,"0.83 [0.76, 0.92]",0.83,0.76,0.92
+Prior activity and isolation,"Most active third of index level, previous 7 days",Events low/high,841/661,,,
+Prior activity and isolation,"Most active third of index level, previous 7 days",τ ratio,"0.82 [0.72, 0.94]",0.82,0.72,0.94
+Prior activity and isolation,"Most active third of index level, previous 7 days",α ratio,"1.09 [0.98, 1.20]",1.09,0.98,1.20
+Prior activity and isolation,"Most active third of index level, previous 7 days",Gain ratio,"0.893 [0.802, 0.996]",0.893,0.802,0.996
+Prior activity and isolation,"Most active third of index level, previous 7 days, SYM-H",Events low/high,933/556,,,
+Prior activity and isolation,"Most active third of index level, previous 7 days, SYM-H",τ ratio,"0.75 [0.65, 0.87]",0.75,0.65,0.87
+Prior activity and isolation,"Most active third of index level, previous 7 days, SYM-H",α ratio,"1.13 [1.03, 1.23]",1.13,1.03,1.23
+Prior activity and isolation,"Most active third of index level, previous 7 days, SYM-H",Gain ratio,"0.85 [0.76, 0.94]",0.85,0.76,0.94
+Prior activity and isolation,"Quietest third of index level, previous 27 days",Events low/high,231/898,,,
+Prior activity and isolation,"Quietest third of index level, previous 27 days",τ ratio,"0.72 [0.62, 0.86]",0.72,0.62,0.86
+Prior activity and isolation,"Quietest third of index level, previous 27 days",α ratio,"1.21 [1.06, 1.36]",1.21,1.06,1.36
+Prior activity and isolation,"Quietest third of index level, previous 27 days",Gain ratio,"0.87 [0.78, 0.99]",0.87,0.78,0.99
+Prior activity and isolation,"Middle third of index level, previous 27 days",Events low/high,743/649,,,
+Prior activity and isolation,"Middle third of index level, previous 27 days",τ ratio,"0.78 [0.67, 0.88]",0.78,0.67,0.88
+Prior activity and isolation,"Middle third of index level, previous 27 days",α ratio,"1.21 [1.09, 1.32]",1.21,1.09,1.32
+Prior activity and isolation,"Middle third of index level, previous 27 days",Gain ratio,"0.94 [0.85, 1.04]",0.94,0.85,1.04
+Prior activity and isolation,"Most active third of index level, previous 27 days",Events low/high,1082/500,,,
+Prior activity and isolation,"Most active third of index level, previous 27 days",τ ratio,"0.82 [0.72, 0.94]",0.82,0.72,0.94
+Prior activity and isolation,"Most active third of index level, previous 27 days",α ratio,"1.02 [0.92, 1.13]",1.02,0.92,1.13
+Prior activity and isolation,"Most active third of index level, previous 27 days",Gain ratio,"0.84 [0.75, 0.94]",0.84,0.75,0.94
+Prior activity and isolation,Steady index in the previous 24 h,Events low/high,490/360,,,
+Prior activity and isolation,Steady index in the previous 24 h,τ ratio,"0.76 [0.62, 0.94]",0.76,0.62,0.94
+Prior activity and isolation,Steady index in the previous 24 h,α ratio,"1.10 [0.96, 1.28]",1.10,0.96,1.28
+Prior activity and isolation,Steady index in the previous 24 h,Gain ratio,"0.83 [0.70, 1.01]",0.83,0.70,1.01
+Prior activity and isolation,Pre-event level within 5 nT of the quiet-day level,Events low/high,586/538,,,
+Prior activity and isolation,Pre-event level within 5 nT of the quiet-day level,τ ratio,"0.82 [0.70, 0.94]",0.82,0.70,0.94
+Prior activity and isolation,Pre-event level within 5 nT of the quiet-day level,α ratio,"1.04 [0.95, 1.14]",1.04,0.95,1.14
+Prior activity and isolation,Pre-event level within 5 nT of the quiet-day level,Gain ratio,"0.85 [0.76, 0.95]",0.85,0.76,0.95
+Prior activity and isolation,Pre-event level within 3 nT of the quiet-day level,Events low/high,359/316,,,
+Prior activity and isolation,Pre-event level within 3 nT of the quiet-day level,τ ratio,"0.77 [0.64, 0.91]",0.77,0.64,0.91
+Prior activity and isolation,Pre-event level within 3 nT of the quiet-day level,α ratio,"1.113 [1.004, 1.219]",1.113,1.004,1.219
+Prior activity and isolation,Pre-event level within 3 nT of the quiet-day level,Gain ratio,"0.86 [0.72, 1.01]",0.86,0.72,1.01
+Prior activity and isolation,"Pre-event level within 5 nT of the quiet-day level, SYM-H",Events low/high,571/488,,,
+Prior activity and isolation,"Pre-event level within 5 nT of the quiet-day level, SYM-H",τ ratio,"0.80 [0.65, 0.97]",0.80,0.65,0.97
+Prior activity and isolation,"Pre-event level within 5 nT of the quiet-day level, SYM-H",α ratio,"1.06 [0.95, 1.18]",1.06,0.95,1.18
+Prior activity and isolation,"Pre-event level within 5 nT of the quiet-day level, SYM-H",Gain ratio,"0.84 [0.73, 0.97]",0.84,0.73,0.97
+Prior activity and isolation,"Pre-event level within 3 nT of the quiet-day level, SYM-H",Events low/high,347/315,,,
+Prior activity and isolation,"Pre-event level within 3 nT of the quiet-day level, SYM-H",τ ratio,"0.86 [0.66, 1.14]",0.86,0.66,1.14
+Prior activity and isolation,"Pre-event level within 3 nT of the quiet-day level, SYM-H",α ratio,"1.05 [0.90, 1.21]",1.05,0.90,1.21
+Prior activity and isolation,"Pre-event level within 3 nT of the quiet-day level, SYM-H",Gain ratio,"0.90 [0.76, 1.09]",0.90,0.76,1.09
+Prior activity and isolation,"Pre-event level within 5 nT of the quiet-day level, Dst",Events low/high,555/476,,,
+Prior activity and isolation,"Pre-event level within 5 nT of the quiet-day level, Dst",τ ratio,"0.81 [0.69, 0.97]",0.81,0.69,0.97
+Prior activity and isolation,"Pre-event level within 5 nT of the quiet-day level, Dst",α ratio,"1.04 [0.94, 1.14]",1.04,0.94,1.14
+Prior activity and isolation,"Pre-event level within 5 nT of the quiet-day level, Dst",Gain ratio,"0.84 [0.72, 0.97]",0.84,0.72,0.97
+Prior activity and isolation,"Pre-event level within 3 nT of the quiet-day level, Dst",Events low/high,342/293,,,
+Prior activity and isolation,"Pre-event level within 3 nT of the quiet-day level, Dst",τ ratio,"0.78 [0.63, 0.96]",0.78,0.63,0.96
+Prior activity and isolation,"Pre-event level within 3 nT of the quiet-day level, Dst",α ratio,"1.03 [0.91, 1.15]",1.03,0.91,1.15
+Prior activity and isolation,"Pre-event level within 3 nT of the quiet-day level, Dst",Gain ratio,"0.80 [0.67, 0.96]",0.80,0.67,0.96
+Prior activity and isolation,Pre-event level within 5 nT of the previous 7 days,Events low/high,750/647,,,
+Prior activity and isolation,Pre-event level within 5 nT of the previous 7 days,τ ratio,"0.79 [0.65, 0.94]",0.79,0.65,0.94
+Prior activity and isolation,Pre-event level within 5 nT of the previous 7 days,α ratio,"1.10 [0.98, 1.24]",1.10,0.98,1.24
+Prior activity and isolation,Pre-event level within 5 nT of the previous 7 days,Gain ratio,"0.86 [0.78, 0.95]",0.86,0.78,0.95
+Prior activity and isolation,Pre-event level within 3 nT of the previous 7 days,Events low/high,477/394,,,
+Prior activity and isolation,Pre-event level within 3 nT of the previous 7 days,τ ratio,"0.80 [0.67, 0.99]",0.80,0.67,0.99
+Prior activity and isolation,Pre-event level within 3 nT of the previous 7 days,α ratio,"1.13 [0.99, 1.28]",1.13,0.99,1.28
+Prior activity and isolation,Pre-event level within 3 nT of the previous 7 days,Gain ratio,"0.91 [0.81, 1.02]",0.91,0.81,1.02
+Prior activity and isolation,"Pre-event level within 5 nT of the previous 7 days, SYM-H",Events low/high,706/593,,,
+Prior activity and isolation,"Pre-event level within 5 nT of the previous 7 days, SYM-H",τ ratio,"0.75 [0.63, 0.91]",0.75,0.63,0.91
+Prior activity and isolation,"Pre-event level within 5 nT of the previous 7 days, SYM-H",α ratio,"1.13 [1.01, 1.27]",1.13,1.01,1.27
+Prior activity and isolation,"Pre-event level within 5 nT of the previous 7 days, SYM-H",Gain ratio,"0.86 [0.76, 0.97]",0.86,0.76,0.97
+Prior activity and isolation,"Pre-event level within 3 nT of the previous 7 days, SYM-H",Events low/high,450/380,,,
+Prior activity and isolation,"Pre-event level within 3 nT of the previous 7 days, SYM-H",τ ratio,"0.74 [0.62, 0.92]",0.74,0.62,0.92
+Prior activity and isolation,"Pre-event level within 3 nT of the previous 7 days, SYM-H",α ratio,"1.15 [1.02, 1.30]",1.15,1.02,1.30
+Prior activity and isolation,"Pre-event level within 3 nT of the previous 7 days, SYM-H",Gain ratio,"0.86 [0.72, 1.03]",0.86,0.72,1.03
+Prior activity and isolation,"Pre-event level within 5 nT of the previous 7 days, Dst",Events low/high,715/590,,,
+Prior activity and isolation,"Pre-event level within 5 nT of the previous 7 days, Dst",τ ratio,"0.839 [0.728, 0.995]",0.839,0.728,0.995
+Prior activity and isolation,"Pre-event level within 5 nT of the previous 7 days, Dst",α ratio,"1.06 [0.96, 1.17]",1.06,0.96,1.17
+Prior activity and isolation,"Pre-event level within 5 nT of the previous 7 days, Dst",Gain ratio,"0.894 [0.794, 1.000]",0.894,0.794,1.000
+Prior activity and isolation,"Pre-event level within 3 nT of the previous 7 days, Dst",Events low/high,449/398,,,
+Prior activity and isolation,"Pre-event level within 3 nT of the previous 7 days, Dst",τ ratio,"0.85 [0.70, 1.05]",0.85,0.70,1.05
+Prior activity and isolation,"Pre-event level within 3 nT of the previous 7 days, Dst",α ratio,"1.03 [0.92, 1.16]",1.03,0.92,1.16
+Prior activity and isolation,"Pre-event level within 3 nT of the previous 7 days, Dst",Gain ratio,"0.88 [0.75, 1.01]",0.88,0.75,1.01
+Prior activity and isolation,Quietest third of quiet-day SME,Events low/high,1337/411,,,
+Prior activity and isolation,Quietest third of quiet-day SME,τ ratio,"0.82 [0.72, 0.94]",0.82,0.72,0.94
+Prior activity and isolation,Quietest third of quiet-day SME,α ratio,"1.01 [0.92, 1.12]",1.01,0.92,1.12
+Prior activity and isolation,Quietest third of quiet-day SME,Gain ratio,"0.83 [0.76, 0.91]",0.83,0.76,0.91
+Prior activity and isolation,Middle third of quiet-day SME,Events low/high,598/753,,,
+Prior activity and isolation,Middle third of quiet-day SME,τ ratio,"0.78 [0.69, 0.89]",0.78,0.69,0.89
+Prior activity and isolation,Middle third of quiet-day SME,α ratio,"1.07 [0.98, 1.19]",1.07,0.98,1.19
+Prior activity and isolation,Middle third of quiet-day SME,Gain ratio,"0.84 [0.77, 0.94]",0.84,0.77,0.94
+Prior activity and isolation,Most active third of quiet-day SME,Events low/high,121/861,,,
+Prior activity and isolation,Most active third of quiet-day SME,τ ratio,"0.74 [0.59, 0.88]",0.74,0.59,0.88
+Prior activity and isolation,Most active third of quiet-day SME,α ratio,"1.34 [1.19, 1.52]",1.34,1.19,1.52
+Prior activity and isolation,Most active third of quiet-day SME,Gain ratio,"0.99 [0.85, 1.14]",0.99,0.85,1.14
+Prior activity and isolation,"Quietest third of quiet-day SME, SYM-H",Events low/high,1355/422,,,
+Prior activity and isolation,"Quietest third of quiet-day SME, SYM-H",τ ratio,"0.83 [0.71, 0.96]",0.83,0.71,0.96
+Prior activity and isolation,"Quietest third of quiet-day SME, SYM-H",α ratio,"1.04 [0.93, 1.15]",1.04,0.93,1.15
+Prior activity and isolation,"Quietest third of quiet-day SME, SYM-H",Gain ratio,"0.86 [0.78, 0.96]",0.86,0.78,0.96
+Prior activity and isolation,"Middle third of quiet-day SME, SYM-H",Events low/high,611/765,,,
+Prior activity and isolation,"Middle third of quiet-day SME, SYM-H",τ ratio,"0.75 [0.66, 0.86]",0.75,0.66,0.86
+Prior activity and isolation,"Middle third of quiet-day SME, SYM-H",α ratio,"1.12 [1.02, 1.24]",1.12,1.02,1.24
+Prior activity and isolation,"Middle third of quiet-day SME, SYM-H",Gain ratio,"0.84 [0.75, 0.95]",0.84,0.75,0.95
+Prior activity and isolation,"Most active third of quiet-day SME, SYM-H",Events low/high,129/876,,,
+Prior activity and isolation,"Most active third of quiet-day SME, SYM-H",τ ratio,"0.81 [0.63, 1.05]",0.81,0.63,1.05
+Prior activity and isolation,"Most active third of quiet-day SME, SYM-H",α ratio,"1.28 [1.13, 1.45]",1.28,1.13,1.45
+Prior activity and isolation,"Most active third of quiet-day SME, SYM-H",Gain ratio,"1.05 [0.84, 1.27]",1.05,0.84,1.27
+Prior activity and isolation,Quiet-day SME of 60–90 nT,Events low/high,1295/450,,,
+Prior activity and isolation,Quiet-day SME of 60–90 nT,τ ratio,"0.77 [0.66, 0.89]",0.77,0.66,0.89
+Prior activity and isolation,Quiet-day SME of 60–90 nT,α ratio,"1.06 [0.95, 1.17]",1.06,0.95,1.17
+Prior activity and isolation,Quiet-day SME of 60–90 nT,Gain ratio,"0.82 [0.74, 0.89]",0.82,0.74,0.89
+Prior activity and isolation,"Quiet-day SME of 60–90 nT, SYM-H",Events low/high,1315/461,,,
+Prior activity and isolation,"Quiet-day SME of 60–90 nT, SYM-H",τ ratio,"0.79 [0.67, 0.89]",0.79,0.67,0.89
+Prior activity and isolation,"Quiet-day SME of 60–90 nT, SYM-H",α ratio,"1.09 [0.99, 1.20]",1.09,0.99,1.20
+Prior activity and isolation,"Quiet-day SME of 60–90 nT, SYM-H",Gain ratio,"0.86 [0.77, 0.95]",0.86,0.77,0.95
+Prior activity and isolation,≥ 48 h without forcing before,Events low/high,238/88,,,
+Prior activity and isolation,≥ 48 h without forcing before,τ ratio,"0.84 [0.66, 1.06]",0.84,0.66,1.06
+Prior activity and isolation,≥ 48 h without forcing before,α ratio,"0.96 [0.85, 1.10]",0.96,0.85,1.10
+Prior activity and isolation,≥ 48 h without forcing before,Gain ratio,"0.81 [0.67, 0.99]",0.81,0.67,0.99
+Prior activity and isolation,≥ 72 h without forcing before,Events low/high,126/35,,,
+Prior activity and isolation,≥ 72 h without forcing before,τ ratio,"0.91 [0.70, 1.21]",0.91,0.70,1.21
+Prior activity and isolation,≥ 72 h without forcing before,α ratio,"0.95 [0.78, 1.18]",0.95,0.78,1.18
+Prior activity and isolation,≥ 72 h without forcing before,Gain ratio,"0.87 [0.70, 1.12]",0.87,0.70,1.12
+Fit windows,Fit restricted to the forcing interval,Events low/high,2056/2047,,,
+Fit windows,Fit restricted to the forcing interval,τ ratio,"0.82 [0.71, 0.93]",0.82,0.71,0.93
+Fit windows,Fit restricted to the forcing interval,α ratio,"1.20 [1.13, 1.29]",1.20,1.13,1.29
+Fit windows,Fit restricted to the forcing interval,Gain ratio,"0.98 [0.88, 1.10]",0.98,0.88,1.10
+Fit windows,Fit restricted to the post-forcing interval (state from data),Events low/high,1458/1346,,,
+Fit windows,Fit restricted to the post-forcing interval (state from data),τ ratio,"0.72 [0.65, 0.80]",0.72,0.65,0.80
+Fit windows,Fit restricted to the post-forcing interval (state from data),α ratio,"1.14 [1.02, 1.28]",1.14,1.02,1.28
+Fit windows,Fit restricted to the post-forcing interval (state from data),Gain ratio,"0.82 [0.74, 0.93]",0.82,0.74,0.93
+Fit windows,Common 6-h post-forcing interval,Events low/high,822/686,,,
+Fit windows,Common 6-h post-forcing interval,τ ratio,"0.77 [0.68, 0.88]",0.77,0.68,0.88
+Fit windows,Common 6-h post-forcing interval,α ratio,"1.12 [1.03, 1.22]",1.12,1.03,1.22
+Fit windows,Common 6-h post-forcing interval,Gain ratio,"0.864 [0.754, 0.996]",0.864,0.754,0.996
+Fit windows,Common 12-h post-forcing interval,Events low/high,670/529,,,
+Fit windows,Common 12-h post-forcing interval,τ ratio,"0.73 [0.63, 0.84]",0.73,0.63,0.84
+Fit windows,Common 12-h post-forcing interval,α ratio,"1.06 [0.97, 1.15]",1.06,0.97,1.15
+Fit windows,Common 12-h post-forcing interval,Gain ratio,"0.78 [0.66, 0.90]",0.78,0.66,0.90
+Fit windows,Common 24-h post-forcing interval,Events low/high,497/336,,,
+Fit windows,Common 24-h post-forcing interval,τ ratio,"0.76 [0.66, 0.90]",0.76,0.66,0.90
+Fit windows,Common 24-h post-forcing interval,α ratio,"1.05 [0.96, 1.15]",1.05,0.96,1.15
+Fit windows,Common 24-h post-forcing interval,Gain ratio,"0.80 [0.71, 0.91]",0.80,0.71,0.91
+Fit windows,Common 48-h post-forcing interval,Events low/high,337/158,,,
+Fit windows,Common 48-h post-forcing interval,τ ratio,"0.75 [0.65, 0.86]",0.75,0.65,0.86
+Fit windows,Common 48-h post-forcing interval,α ratio,"1.01 [0.91, 1.13]",1.01,0.91,1.13
+Fit windows,Common 48-h post-forcing interval,Gain ratio,"0.76 [0.68, 0.83]",0.76,0.68,0.83
+Model variants,Coupling E_KL,Events low/high,2056/2047,,,
+Model variants,Coupling E_KL,τ ratio,"0.73 [0.67, 0.81]",0.73,0.67,0.81
+Model variants,Coupling E_KL,α ratio,"1.15 [1.06, 1.25]",1.15,1.06,1.25
+Model variants,Coupling E_KL,Gain ratio,"0.84 [0.79, 0.90]",0.84,0.79,0.90
+Model variants,"Coupling E_KL, SYM-H",Events low/high,2095/2087,,,
+Model variants,"Coupling E_KL, SYM-H",τ ratio,"0.73 [0.66, 0.81]",0.73,0.66,0.81
+Model variants,"Coupling E_KL, SYM-H",α ratio,"1.17 [1.08, 1.28]",1.17,1.08,1.28
+Model variants,"Coupling E_KL, SYM-H",Gain ratio,"0.86 [0.80, 0.92]",0.86,0.80,0.92
+Model variants,Coupling dΦ/dt,Events low/high,2056/2047,,,
+Model variants,Coupling dΦ/dt,τ ratio,"0.70 [0.65, 0.75]",0.70,0.65,0.75
+Model variants,Coupling dΦ/dt,α ratio,"1.10 [1.03, 1.18]",1.10,1.03,1.18
+Model variants,Coupling dΦ/dt,Gain ratio,"0.77 [0.73, 0.82]",0.77,0.73,0.82
+Model variants,Coupling Newell-P,Events low/high,2056/2047,,,
+Model variants,Coupling Newell-P,τ ratio,"0.75 [0.69, 0.81]",0.75,0.69,0.81
+Model variants,Coupling Newell-P,α ratio,"1.07 [0.99, 1.16]",1.07,0.99,1.16
+Model variants,Coupling Newell-P,Gain ratio,"0.80 [0.75, 0.86]",0.80,0.75,0.86
+Model variants,"Coupling Newell-P, SYM-H",Events low/high,2095/2087,,,
+Model variants,"Coupling Newell-P, SYM-H",τ ratio,"0.73 [0.67, 0.81]",0.73,0.67,0.81
+Model variants,"Coupling Newell-P, SYM-H",α ratio,"1.10 [1.02, 1.19]",1.10,1.02,1.19
+Model variants,"Coupling Newell-P, SYM-H",Gain ratio,"0.81 [0.75, 0.88]",0.81,0.75,0.88
+Model variants,Injection threshold E_c = 0.5 mV/m,Events low/high,2056/2047,,,
+Model variants,Injection threshold E_c = 0.5 mV/m,τ ratio,"0.78 [0.72, 0.85]",0.78,0.72,0.85
+Model variants,Injection threshold E_c = 0.5 mV/m,α ratio,"1.17 [1.10, 1.24]",1.17,1.10,1.24
+Model variants,Injection threshold E_c = 0.5 mV/m,Gain ratio,"0.91 [0.85, 0.98]",0.91,0.85,0.98
+Model variants,Injection threshold E_c = 1.0 mV/m,Events low/high,2056/2047,,,
+Model variants,Injection threshold E_c = 1.0 mV/m,τ ratio,"0.82 [0.75, 0.90]",0.82,0.75,0.90
+Model variants,Injection threshold E_c = 1.0 mV/m,α ratio,"1.20 [1.10, 1.30]",1.20,1.10,1.30
+Model variants,Injection threshold E_c = 1.0 mV/m,Gain ratio,"0.99 [0.90, 1.08]",0.99,0.90,1.08
+Model variants,Free level with linear drift,Events low/high,2056/2047,,,
+Model variants,Free level with linear drift,τ ratio,"0.74 [0.67, 0.83]",0.74,0.67,0.83
+Model variants,Free level with linear drift,α ratio,"1.14 [1.07, 1.21]",1.14,1.07,1.21
+Model variants,Free level with linear drift,Gain ratio,"0.85 [0.77, 0.92]",0.85,0.77,0.92
+Model variants,"Free level with linear drift, SYM-H",Events low/high,2095/2087,,,
+Model variants,"Free level with linear drift, SYM-H",τ ratio,"0.75 [0.67, 0.84]",0.75,0.67,0.84
+Model variants,"Free level with linear drift, SYM-H",α ratio,"1.14 [1.07, 1.21]",1.14,1.07,1.21
+Model variants,"Free level with linear drift, SYM-H",Gain ratio,"0.85 [0.78, 0.93]",0.85,0.78,0.93
+Model variants,Free level with 24-h slow relaxation,Events low/high,2056/2047,,,
+Model variants,Free level with 24-h slow relaxation,τ ratio,"0.74 [0.67, 0.83]",0.74,0.67,0.83
+Model variants,Free level with 24-h slow relaxation,α ratio,"1.14 [1.07, 1.21]",1.14,1.07,1.21
+Model variants,Free level with 24-h slow relaxation,Gain ratio,"0.85 [0.77, 0.93]",0.85,0.77,0.93
+Model variants,Free level with 48-h slow relaxation,Events low/high,2056/2047,,,
+Model variants,Free level with 48-h slow relaxation,τ ratio,"0.74 [0.67, 0.83]",0.74,0.67,0.83
+Model variants,Free level with 48-h slow relaxation,α ratio,"1.14 [1.07, 1.21]",1.14,1.07,1.21
+Model variants,Free level with 48-h slow relaxation,Gain ratio,"0.84 [0.77, 0.93]",0.84,0.77,0.93
+Model variants,Free level with 96-h slow relaxation,Events low/high,2056/2047,,,
+Model variants,Free level with 96-h slow relaxation,τ ratio,"0.74 [0.67, 0.83]",0.74,0.67,0.83
+Model variants,Free level with 96-h slow relaxation,α ratio,"1.13 [1.07, 1.20]",1.13,1.07,1.20
+Model variants,Free level with 96-h slow relaxation,Gain ratio,"0.84 [0.77, 0.92]",0.84,0.77,0.92
+Model variants,"Level fixed at pre-event, no slow term (misfit ×6.47)",Events low/high,2056/2047,,,
+Model variants,"Level fixed at pre-event, no slow term (misfit ×6.47)",τ ratio,"1.08 [0.89, 1.31]",1.08,0.89,1.31
+Model variants,"Level fixed at pre-event, no slow term (misfit ×6.47)",α ratio,"1.05 [0.96, 1.15]",1.05,0.96,1.15
+Model variants,"Level fixed at pre-event, no slow term (misfit ×6.47)",Gain ratio,"1.13 [0.98, 1.31]",1.13,0.98,1.31
+Model variants,"Level fixed at pre-event, with 48-h slow relaxation (misfit ×1.21)",Events low/high,2056/2047,,,
+Model variants,"Level fixed at pre-event, with 48-h slow relaxation (misfit ×1.21)",τ ratio,"0.67 [0.56, 0.78]",0.67,0.56,0.78
+Model variants,"Level fixed at pre-event, with 48-h slow relaxation (misfit ×1.21)",α ratio,"1.20 [1.12, 1.29]",1.20,1.12,1.29
+Model variants,"Level fixed at pre-event, with 48-h slow relaxation (misfit ×1.21)",Gain ratio,"0.80 [0.70, 0.90]",0.80,0.70,0.90
+Model variants,"Level fixed at pre-event, no slow term, SYM-H (misfit ×5.44)",Events low/high,2095/2087,,,
+Model variants,"Level fixed at pre-event, no slow term, SYM-H (misfit ×5.44)",τ ratio,"1.03 [0.86, 1.24]",1.03,0.86,1.24
+Model variants,"Level fixed at pre-event, no slow term, SYM-H (misfit ×5.44)",α ratio,"1.07 [0.98, 1.17]",1.07,0.98,1.17
+Model variants,"Level fixed at pre-event, no slow term, SYM-H (misfit ×5.44)",Gain ratio,"1.10 [0.96, 1.26]",1.10,0.96,1.26
+Model variants,"Level fixed at pre-event, with 48-h slow relaxation, SYM-H (misfit ×1.16)",Events low/high,2095/2087,,,
+Model variants,"Level fixed at pre-event, with 48-h slow relaxation, SYM-H (misfit ×1.16)",τ ratio,"0.69 [0.59, 0.80]",0.69,0.59,0.80
+Model variants,"Level fixed at pre-event, with 48-h slow relaxation, SYM-H (misfit ×1.16)",α ratio,"1.20 [1.12, 1.28]",1.20,1.12,1.28
+Model variants,"Level fixed at pre-event, with 48-h slow relaxation, SYM-H (misfit ×1.16)",Gain ratio,"0.82 [0.72, 0.93]",0.82,0.72,0.93
+Model variants,"E_c = 0.5 mV/m, level fixed at pre-event (misfit ×5.90)",Events low/high,2056/2047,,,
+Model variants,"E_c = 0.5 mV/m, level fixed at pre-event (misfit ×5.90)",τ ratio,"1.23 [1.03, 1.47]",1.23,1.03,1.47
+Model variants,"E_c = 0.5 mV/m, level fixed at pre-event (misfit ×5.90)",α ratio,"1.06 [0.97, 1.15]",1.06,0.97,1.15
+Model variants,"E_c = 0.5 mV/m, level fixed at pre-event (misfit ×5.90)",Gain ratio,"1.30 [1.15, 1.48]",1.30,1.15,1.48
+Model variants,"E_c = 0.5 mV/m, level fixed with 48-h slow relaxation (misfit ×1.13)",Events low/high,2056/2047,,,
+Model variants,"E_c = 0.5 mV/m, level fixed with 48-h slow relaxation (misfit ×1.13)",τ ratio,"0.73 [0.64, 0.83]",0.73,0.64,0.83
+Model variants,"E_c = 0.5 mV/m, level fixed with 48-h slow relaxation (misfit ×1.13)",α ratio,"1.26 [1.18, 1.35]",1.26,1.18,1.35
+Model variants,"E_c = 0.5 mV/m, level fixed with 48-h slow relaxation (misfit ×1.13)",Gain ratio,"0.92 [0.82, 1.02]",0.92,0.82,1.02
+Model variants,"E_c = 1.0 mV/m, level fixed at pre-event (misfit ×5.58)",Events low/high,2056/2047,,,
+Model variants,"E_c = 1.0 mV/m, level fixed at pre-event (misfit ×5.58)",τ ratio,"1.36 [1.13, 1.63]",1.36,1.13,1.63
+Model variants,"E_c = 1.0 mV/m, level fixed at pre-event (misfit ×5.58)",α ratio,"1.07 [0.97, 1.17]",1.07,0.97,1.17
+Model variants,"E_c = 1.0 mV/m, level fixed at pre-event (misfit ×5.58)",Gain ratio,"1.45 [1.27, 1.65]",1.45,1.27,1.65
+Model variants,"E_c = 1.0 mV/m, level fixed with 48-h slow relaxation (misfit ×1.16)",Events low/high,2056/2047,,,
+Model variants,"E_c = 1.0 mV/m, level fixed with 48-h slow relaxation (misfit ×1.16)",τ ratio,"0.80 [0.69, 0.93]",0.80,0.69,0.93
+Model variants,"E_c = 1.0 mV/m, level fixed with 48-h slow relaxation (misfit ×1.16)",α ratio,"1.30 [1.19, 1.41]",1.30,1.19,1.41
+Model variants,"E_c = 1.0 mV/m, level fixed with 48-h slow relaxation (misfit ×1.16)",Gain ratio,"1.04 [0.91, 1.18]",1.04,0.91,1.18
+Model variants,"E_c = 0.5 mV/m, level fixed with 48-h slow relaxation, SYM-H (misfit ×1.11)",Events low/high,2095/2087,,,
+Model variants,"E_c = 0.5 mV/m, level fixed with 48-h slow relaxation, SYM-H (misfit ×1.11)",τ ratio,"0.76 [0.66, 0.87]",0.76,0.66,0.87
+Model variants,"E_c = 0.5 mV/m, level fixed with 48-h slow relaxation, SYM-H (misfit ×1.11)",α ratio,"1.24 [1.16, 1.33]",1.24,1.16,1.33
+Model variants,"E_c = 0.5 mV/m, level fixed with 48-h slow relaxation, SYM-H (misfit ×1.11)",Gain ratio,"0.94 [0.84, 1.06]",0.94,0.84,1.06
+Model variants,"E_c = 1.0 mV/m, level fixed with 48-h slow relaxation, SYM-H (misfit ×1.14)",Events low/high,2095/2087,,,
+Model variants,"E_c = 1.0 mV/m, level fixed with 48-h slow relaxation, SYM-H (misfit ×1.14)",τ ratio,"0.84 [0.72, 0.97]",0.84,0.72,0.97
+Model variants,"E_c = 1.0 mV/m, level fixed with 48-h slow relaxation, SYM-H (misfit ×1.14)",α ratio,"1.27 [1.17, 1.39]",1.27,1.17,1.39
+Model variants,"E_c = 1.0 mV/m, level fixed with 48-h slow relaxation, SYM-H (misfit ×1.14)",Gain ratio,"1.07 [0.94, 1.20]",1.07,0.94,1.20
+Covariate weighting,"Balanced on nine covariates, weights re-estimated per draw (trimmed)",Events low/high,2031/1927,,,
+Covariate weighting,"Balanced on nine covariates, weights re-estimated per draw (trimmed)",τ ratio,"0.70 [0.62, 0.79]",0.70,0.62,0.79
+Covariate weighting,"Balanced on nine covariates, weights re-estimated per draw (trimmed)",α ratio,"1.12 [1.02, 1.23]",1.12,1.02,1.23
+Covariate weighting,"Balanced on nine covariates, weights re-estimated per draw (trimmed)",Gain ratio,"0.78 [0.71, 0.86]",0.78,0.71,0.86
+Covariate weighting,"Same, propensities clipped",Events low/high,2054/2042,,,
+Covariate weighting,"Same, propensities clipped",τ ratio,"0.69 [0.61, 0.78]",0.69,0.61,0.78
+Covariate weighting,"Same, propensities clipped",α ratio,"1.12 [1.02, 1.23]",1.12,1.02,1.23
+Covariate weighting,"Same, propensities clipped",Gain ratio,"0.77 [0.71, 0.84]",0.77,0.71,0.84
+Covariate weighting,"Same, plus season, driver and cycle (trimmed)",Events low/high,1892/1807,,,
+Covariate weighting,"Same, plus season, driver and cycle (trimmed)",τ ratio,"0.72 [0.62, 0.83]",0.72,0.62,0.83
+Covariate weighting,"Same, plus season, driver and cycle (trimmed)",α ratio,"1.11 [1.02, 1.24]",1.11,1.02,1.24
+Covariate weighting,"Same, plus season, driver and cycle (trimmed)",Gain ratio,"0.80 [0.73, 0.87]",0.80,0.73,0.87
+Covariate weighting,"Same, plus season, driver and cycle (clipped)",Events low/high,2054/2042,,,
+Covariate weighting,"Same, plus season, driver and cycle (clipped)",τ ratio,"0.69 [0.60, 0.78]",0.69,0.60,0.78
+Covariate weighting,"Same, plus season, driver and cycle (clipped)",α ratio,"1.12 [0.98, 1.27]",1.12,0.98,1.27
+Covariate weighting,"Same, plus season, driver and cycle (clipped)",Gain ratio,"0.77 [0.68, 0.85]",0.77,0.68,0.85
+27-day modulation of F10.7,"27-day F10.7 modulation, all events",Events low/high,2060/2054,,,
+27-day modulation of F10.7,"27-day F10.7 modulation, all events",τ ratio,"0.98 [0.89, 1.07]",0.98,0.89,1.07
+27-day modulation of F10.7,"27-day F10.7 modulation, all events",α ratio,"1.01 [0.95, 1.07]",1.01,0.95,1.07
+27-day modulation of F10.7,"27-day F10.7 modulation, all events",Gain ratio,"0.99 [0.92, 1.05]",0.99,0.92,1.05
+27-day modulation of F10.7,27-day modulation inside lowest tercile,Events low/high,228/417,,,
+27-day modulation of F10.7,27-day modulation inside lowest tercile,τ ratio,"1.02 [0.83, 1.27]",1.02,0.83,1.27
+27-day modulation of F10.7,27-day modulation inside lowest tercile,α ratio,"1.01 [0.85, 1.19]",1.01,0.85,1.19
+27-day modulation of F10.7,27-day modulation inside lowest tercile,Gain ratio,"1.04 [0.91, 1.18]",1.04,0.91,1.18
+27-day modulation of F10.7,27-day modulation inside middle tercile,Events low/high,888/773,,,
+27-day modulation of F10.7,27-day modulation inside middle tercile,τ ratio,"1.00 [0.88, 1.15]",1.00,0.88,1.15
+27-day modulation of F10.7,27-day modulation inside middle tercile,α ratio,"1.01 [0.92, 1.11]",1.01,0.92,1.11
+27-day modulation of F10.7,27-day modulation inside middle tercile,Gain ratio,"1.01 [0.91, 1.13]",1.01,0.91,1.13
+27-day modulation of F10.7,27-day modulation inside highest tercile,Events low/high,944/864,,,
+27-day modulation of F10.7,27-day modulation inside highest tercile,τ ratio,"0.94 [0.83, 1.07]",0.94,0.83,1.07
+27-day modulation of F10.7,27-day modulation inside highest tercile,α ratio,"1.00 [0.92, 1.10]",1.00,0.92,1.10
+27-day modulation of F10.7,27-day modulation inside highest tercile,Gain ratio,"0.94 [0.86, 1.03]",0.94,0.86,1.03

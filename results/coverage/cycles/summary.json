@@ -1,0 +1,51 @@
+{
+ "summary": {
+  "n": {
+   "alpha09": 32,
+   "null": 32,
+   "tau13": 32
+  },
+  "coverage_alpha": {
+   "alpha09": 0.9688,
+   "null": 0.9688,
+   "tau13": 1.0
+  },
+  "coverage_tau": {
+   "alpha09": 0.9375,
+   "null": 0.9688,
+   "tau13": 0.9375
+  },
+  "a_med": {
+   "alpha09": 0.8979,
+   "null": 1.0003,
+   "tau13": 0.9979
+  },
+  "t_med": {
+   "alpha09": 1.0018,
+   "null": 1.0079,
+   "tau13": 1.3198
+  }
+ },
+ "verdicts": {
+  "equal (H1)": {
+   "alpha09": 0.03,
+   "null": 0.88,
+   "tau13": 0.97
+  },
+  "higher (H3)": {
+   "alpha09": 0.0,
+   "null": 0.03,
+   "tau13": 0.0
+  },
+  "inconclusive": {
+   "alpha09": 0.0,
+   "null": 0.09,
+   "tau13": 0.03
+  },
+  "lower (H2)": {
+   "alpha09": 0.97,
+   "null": 0.0,
+   "tau13": 0.0
+  }
+ }
+}
