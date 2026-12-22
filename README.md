@@ -11,6 +11,7 @@ T. R. C. Stekel · Federal Institute of São Paulo (IFSP)
 [![uv](https://img.shields.io/badge/env-uv%20locked-DE5FE9.svg)](https://docs.astral.sh/uv/)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Results: CC BY 4.0](https://img.shields.io/badge/results-CC%20BY%204.0-lightgrey.svg)](results/LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25535778.svg)](https://doi.org/10.5281/zenodo.25535778)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--3135--3656-A6CE39.svg)](https://orcid.org/0000-0002-3135-3656)
 
 </div>
@@ -143,7 +144,7 @@ We gratefully acknowledge the SuperMAG collaborators (https://supermag.jhuapl.ed
 
 ## Citation
 
-If you use this code or its results, please cite the paper and the archived software ([`CITATION.cff`](CITATION.cff); GitHub's *Cite this repository* button gives the formatted entry).
+If you use this code or its results, please cite the paper and the archived software (Zenodo, [doi:10.5281/zenodo.25535778](https://doi.org/10.5281/zenodo.25535778); [`CITATION.cff`](CITATION.cff); GitHub's *Cite this repository* button gives the formatted entry).
 
 ```bibtex
 @article{Stekel_ring_current_recovery,

@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software or its results, please cite the paper and the archived software."
 title: "storm-ring-current-dynamics: code and results for 'Ring Current Indices Recover for Longer at High Solar Activity'"
 version: 1.0.0
+doi: "10.5281/zenodo.25535778"
 license: MIT
 repository-code: "https://github.com/tardellirs/storm-ring-current-dynamics"
 authors:
