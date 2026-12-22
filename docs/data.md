@@ -47,7 +47,7 @@ Van Allen Probes data are public under the NASA open data policy; acknowledge th
 
 **Magnetic field at geosynchronous orbit (GOES 8–18).** NOAA NCEI, public domain (acknowledge NOAA NCEI); `scripts/goes/fetch.py all`, then `merge`, writes `data/goes/hp5_<satellite>.parquet` (5-min Hp, the component perpendicular to the orbit plane, and longitude; about 0.3 GB). GOES 8–15: monthly CSV files of the Space Environment Monitor archive (https://www.ncei.noaa.gov/data/goes-space-environment-monitor/access/avg/; 5-min averages for GOES 8–12, 1-min values for GOES 13–15). GOES 16–18: 1-min Level 2 magnetometer files (`b_epn`, whose P component is Hp) from the NOAA archive, reduced to 5-min means (`h5py` is needed). The quiet-day reference of each event uses the five days of lowest mean SME in the 27 days before it.
 
-## Archived data package (Zenodo)
+## Archived data package (Zenodo, doi:10.5281/zenodo.25537172)
 
 The package is assembled by `tools/build_data_package.py` and carries a SHA-256 manifest. It lets the event catalog and the solar wind forcing be used without rebuilding them. It contains:
 

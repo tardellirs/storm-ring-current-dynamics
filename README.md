@@ -11,7 +11,8 @@ T. R. C. Stekel · Federal Institute of São Paulo (IFSP)
 [![uv](https://img.shields.io/badge/env-uv%20locked-DE5FE9.svg)](https://docs.astral.sh/uv/)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Results: CC BY 4.0](https://img.shields.io/badge/results-CC%20BY%204.0-lightgrey.svg)](results/LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25535778.svg)](https://doi.org/10.5281/zenodo.25535778)
+[![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25535778.svg)](https://doi.org/10.5281/zenodo.25535778)
+[![Data DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25537172.svg)](https://doi.org/10.5281/zenodo.25537172)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--3135--3656-A6CE39.svg)](https://orcid.org/0000-0002-3135-3656)
 
 </div>
@@ -138,7 +139,7 @@ For a quick check of any analysis on a random subset of events, pass `--frac` (f
 
 ## Data and acknowledgments
 
-All inputs are public; sources, versions and terms of use are listed in [`docs/data.md`](docs/data.md). The geomagnetic indices and the SuperMAG station data are **not redistributed**, following the SuperMAG and Kyoto data policies; the scripts download them. The solar wind analysis base, the forcing-selected event tables and the driver labels are archived on Zenodo with the release.
+All inputs are public; sources, versions and terms of use are listed in [`docs/data.md`](docs/data.md). The geomagnetic indices and the SuperMAG station data are **not redistributed**, following the SuperMAG and Kyoto data policies; the scripts download them. The solar wind analysis base, the forcing-selected event tables and the driver labels are archived on Zenodo ([doi:10.5281/zenodo.25537172](https://doi.org/10.5281/zenodo.25537172)).
 
 We gratefully acknowledge the SuperMAG collaborators (https://supermag.jhuapl.edu/info/?page=acknowledgement) and the ground magnetometer networks listed in the paper; NASA/GSFC's Space Physics Data Facility for OMNIWeb and OMNI data; the WDC for Geomagnetism, Kyoto, for SYM-H and Dst; I. G. Richardson and H. V. Cane for the ICME list; Yu. I. Yermolaev and colleagues (IKI) for the solar wind type catalog; CelesTrak for F10.7; the Van Allen Probes RBSPICE and ECT teams; the ERG (Arase) Science Center; NOAA NCEI for GOES magnetometer data; and LASP LISIRD for the Lyman-α composite.
 
