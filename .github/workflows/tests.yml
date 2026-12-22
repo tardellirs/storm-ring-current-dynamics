@@ -18,7 +18,7 @@ jobs:
         run: uv run --with pytest python -m pytest -q tests
       - name: Regenerate the paper figures from the results
         run: uv run python scripts/figures.py
-      - name: Figures must be byte-identical to the committed ones
-        run: git diff --exit-code figs/
+      - name: Figures must match the committed ones pixel by pixel
+        run: uv run --with pillow python tools/compare_figures.py
       - name: Supporting Information tables S1-S17 print from the results
         run: uv run python scripts/tables_supplement.py > /dev/null
