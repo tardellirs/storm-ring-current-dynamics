@@ -1,7 +1,7 @@
 {
   "title": "storm-ring-current-dynamics: code and results for \"Ring Current Indices Recover for Longer at High Solar Activity\"",
   "upload_type": "software",
-  "description": "Code, results and figures for the paper \"Ring Current Indices Recover for Longer at High Solar Activity: A Data-Driven Dynamical Analysis of Solar Wind Forcing Events, 1996–2026\" (submitted to JGR: Space Physics). Events are selected by solar wind forcing from OMNI (1996–2026) and fitted by output error with a Burton-type injection-decay model with a free end level per event, with event-bootstrap intervals calibrated on synthetic indices (SuperMAG SMR; SYM-H and Dst as checks). Also included: matched-pair and late-rise analyses by solar activity (F10.7), single SuperMAG stations, charge-exchange loss from Van Allen Probes and Arase ion spectra, and GOES geosynchronous magnetic field. Code under the MIT license; results and figures under CC BY 4.0.",
+  "description": "Code, results and figures for the paper \"Ring Current Indices Recover for Longer at High Solar Activity: A Data-Driven Dynamical Analysis of Solar Wind Forcing Events, 1996–2026\". Events are selected by solar wind forcing from OMNI (1996–2026) and fitted by output error with a Burton-type injection-decay model with a free end level per event, with event-bootstrap intervals calibrated on synthetic indices (SuperMAG SMR; SYM-H and Dst as checks). Also included: matched-pair and late-rise analyses by solar activity (F10.7), single SuperMAG stations, charge-exchange loss from Van Allen Probes and Arase ion spectra, and GOES geosynchronous magnetic field. Code under the MIT license; results and figures under CC BY 4.0.",
   "creators": [
     {
       "name": "Stekel, Tardelli Ronan Coelho",
