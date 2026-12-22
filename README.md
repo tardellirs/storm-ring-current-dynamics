@@ -4,7 +4,7 @@
 
 **Code, results and figures for**<br>
 *Ring Current Indices Recover for Longer at High Solar Activity: A Data-Driven Dynamical Analysis of Solar Wind Forcing Events, 1996–2026*<br>
-T. R. C. Stekel · submitted to *Journal of Geophysical Research: Space Physics*
+T. R. C. Stekel · Federal Institute of São Paulo (IFSP)
 
 [![tests](https://github.com/tardellirs/storm-ring-current-dynamics/actions/workflows/tests.yml/badge.svg)](https://github.com/tardellirs/storm-ring-current-dynamics/actions/workflows/tests.yml)
 [![Python 3.14](https://img.shields.io/badge/python-3.14-3776AB.svg)](https://www.python.org/)
