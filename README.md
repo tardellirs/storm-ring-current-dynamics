@@ -39,7 +39,7 @@ The recovery of the ring current indices from the same solar wind driving depend
 
 Events are selected by **solar wind forcing**, not by storm outcome, from OMNI 1-min data (1996–2026). Each event is fitted by **output error** with
 
-$$\frac{dX^{\ast}}{dt} = \alpha\,Q(t) - \frac{X^{\ast}}{\tau}, \qquad Y = X^{\ast} + u_e + b\left(\sqrt{P} - \sqrt{P_0}\right),$$
+$$\frac{dX^{\ast}}{dt} = \alpha Q(t) - \frac{X^{\ast}}{\tau}, \qquad Y = X^{\ast} + u_e + b\left(\sqrt{P} - \sqrt{P_0}\right),$$
 
 where $Q$ is the solar wind coupling function, $u_e$ a free end level per event and $P$ the solar wind dynamic pressure. Parameters are estimated by group (terciles of 81-day F10.7, solar cycles, driver types), with **event-bootstrap** intervals whose coverage is calibrated on synthetic indices built on the real forcing. SuperMAG SMR is the primary index; SYM-H and Dst are checks, and Cycle 22 is an independent sample.
 
