@@ -21,11 +21,6 @@ T. R. C. Stekel · Federal Institute of São Paulo (IFSP)
 
 The recovery of the ring current indices from the same solar wind driving depends on solar activity. Matched in driving, events recover alike for about 10 h after the index minimum; afterwards the index recovers far less when the Sun is quiet and keeps recovering through the next day when it is active.
 
-<p align="center">
-  <img src="figs/fig3_epoch.png" width="560" alt="Median SMR relative to the pre-event level for 141 pairs of events matched in solar wind driving: the curves for the lowest and highest F10.7 terciles coincide for about 10 h after the minimum and then separate.">
-</p>
-<p align="center"><sub><b>Figure 3 of the paper.</b> SMR minus its pre-event level, medians over 141 pairs of events matched in solar wind driving, lowest against highest tercile of 81-day F10.7. Bands: 95% bootstrap intervals.</sub></p>
-
 ## Main results
 
 | | Result |
